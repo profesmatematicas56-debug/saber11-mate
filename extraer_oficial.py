@@ -9,6 +9,8 @@ def guardar(b64, nombre):
     if im.width > 1000: im = im.resize((1000, round(im.height*1000/im.width)), Image.LANCZOS)
     im.save(out/"img"/nombre, "WEBP", quality=72, method=6); return {"src": "img/"+nombre, "w": im.width, "h": im.height}
 items, ctx_actual, ctx_img = [], None, {}
+exp_f = src/"explicaciones_oficiales.json"
+EXPL = json.loads(exp_f.read_text(encoding="utf-8")) if exp_f.exists() else {}
 for f in sorted(src.glob("banco_oficial_web_parte*.html")):
     h = f.read_text(encoding="utf-8")
     for m in re.finditer(r'<section class="(q|ctx)"(?: id="q(\d+)")?>(.*?)</section>', h, re.S):
@@ -23,6 +25,7 @@ for f in sorted(src.glob("banco_oficial_web_parte*.html")):
             if c not in ctx_img: ctx_img[c] = [guardar(b, f"ctx_{c[:-4]}_{i}.webp") for i, b in enumerate(ctx_actual)]
             q["contexto"] = ctx_img[c]
         if d.get("tambien_en"): q["tambien_en"] = d["tambien_en"]
+        if str(n) in EXPL: q["explicacion"] = EXPL[str(n)]
         items.append(q)
 items.sort(key=lambda q: q["n"])
 (out/"oficial.json").write_text(json.dumps({"aviso": "Preguntas publicadas por el ICFES, reproducidas sin modificaciones. Uso académico sin fines de lucro. © ICFES.", "preguntas": items}, ensure_ascii=False, separators=(",",":")), encoding="utf-8")

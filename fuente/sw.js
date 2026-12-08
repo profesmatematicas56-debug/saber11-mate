@@ -3,7 +3,8 @@ const VERSION = '__VERSION__';
 const CACHE_APP = 'saber11-app-' + VERSION;
 const CACHE_IMG = 'saber11-img-v1'; // las imágenes se nombran por su huella: no cambian, se conservan entre versiones
 const APP = ['./', 'index.html', 'estilos.css', 'app.js', 'config.js', 'manifest.webmanifest',
-  'icons/icono-192.png', 'icons/icono-512.png', 'banco/banco.json', 'oficial/oficial.json'];
+  'icons/icono-192.png', 'icons/icono-512.png', 'banco/banco.json', 'oficial/oficial.json',
+  'fuentes/Outfit-Regular.woff2', 'fuentes/Outfit-Bold.woff2', 'fuentes/BricolageGrotesque-Bold.woff2'];
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE_APP).then(c => c.addAll(APP.map(u => new Request(u, { cache: 'reload' })))));

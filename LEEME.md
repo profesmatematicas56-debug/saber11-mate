@@ -11,7 +11,8 @@ App web instalable para que los estudiantes de grado 11 practiquen Matemáticas 
 - **Por tema:** Estadística, Álgebra y cálculo, Geometría, por competencia o por cada uno de los 108 temas.
 - **Oficiales ICFES:** las 67 preguntas publicadas (2018/2019 y 2026), con las mismas reglas. Son fijas: cuando las responde todas, no hay más.
 - **Mi progreso:** racha de días, aciertos por competencia y componente, temas más débiles.
-- Figuras a color.
+- Figuras a color. Diseño en modo noche con degradados, niveles, XP, insignias y confeti.
+- Las 67 oficiales traen procedimiento escrito y verificado contra la clave del ICFES.
 
 ## De dónde salen las preguntas
 

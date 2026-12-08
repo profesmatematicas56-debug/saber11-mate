@@ -86,6 +86,39 @@ function elegir(pool, n, conPesos) {
   return barajar(out);
 }
 
+/* ---------------------------------------------------------------- puntos, niveles y logros */
+// Recompensas por esfuerzo y por acierto, nunca castigos: perder la racha no quita nada.
+const NIVELES = [
+  ['🌱', 'Semilla'], ['✏️', 'Aprendiz'], ['🧮', 'Calculador'], ['📐', 'Geómetra'], ['📊', 'Analista'],
+  ['🧠', 'Estratega'], ['🚀', 'Imparable'], ['💎', 'Experto'], ['🏆', 'Leyenda ICFES'], ['👑', 'Genio 500'],
+];
+const xpNivel = n => 50 * n * (n + 1); // XP acumulado para llegar al nivel n+1 (0, 100, 300, 600, ...)
+function nivel(xp = E.xp || 0) {
+  let n = 0; while (n < NIVELES.length - 1 && xp >= xpNivel(n + 1)) n++;
+  const desde = xpNivel(n), hasta = xpNivel(n + 1);
+  return { n, em: NIVELES[n][0], nombre: NIVELES[n][1], desde, hasta, avance: Math.min(100, Math.round(100 * (xp - desde) / (hasta - desde))) };
+}
+const LOGROS = [
+  { id: 'primera', em: '🎯', t: 'Primer paso', d: 'Terminaste tu primera práctica', ok: () => E.historial.length >= 1 },
+  { id: 'r3', em: '🔥', t: 'En llamas', d: '3 días seguidos', ok: () => racha() >= 3 },
+  { id: 'r7', em: '⚡', t: 'Semana perfecta', d: '7 días seguidos', ok: () => racha() >= 7 },
+  { id: 'r30', em: '🌋', t: 'Volcán', d: '30 días seguidos', ok: () => racha() >= 30 },
+  { id: 'c50', em: '💪', t: 'Calentando', d: '50 preguntas respondidas', ok: () => totales().n >= 50 },
+  { id: 'c200', em: '🏋️', t: 'Atleta mental', d: '200 preguntas respondidas', ok: () => totales().n >= 200 },
+  { id: 'c500', em: '🦾', t: 'Máquina', d: '500 preguntas respondidas', ok: () => totales().n >= 500 },
+  { id: 'perfecta', em: '💯', t: 'Perfecta', d: 'Todas bien en una práctica', ok: () => E.historial.some(h => h.n >= 10 && h.b === h.n) },
+  { id: 'veinte', em: '🧗', t: 'Va con todo', d: 'Terminaste una práctica de 20', ok: () => E.historial.some(h => h.n >= 20) },
+  { id: 'oficial', em: '🏛️', t: 'Como en el examen', d: 'Practicaste con preguntas oficiales', ok: () => Object.keys(E.oficial).length >= 10 },
+  { id: 'veloz', em: '⏱️', t: 'Contrarreloj', d: '10 bien en menos de 15 min', ok: () => E.historial.some(h => h.b >= 10 && h.min && h.min < 15) },
+  { id: 'nivel5', em: '🚀', t: 'Despegue', d: 'Llegaste al nivel 5', ok: () => nivel().n >= 4 },
+];
+function revisarLogros() {
+  E.logros = E.logros || [];
+  const nuevos = LOGROS.filter(l => !E.logros.includes(l.id) && l.ok());
+  nuevos.forEach(l => E.logros.push(l.id));
+  return nuevos.map(l => l.id);
+}
+
 /* ---------------------------------------------------------------- sesiones */
 // Reglas del docente: máximo 20 preguntas por sesión (10, 15 o 20), 2,5 minutos por pregunta,
 // respuestas y procedimiento solo al final, y nunca una pregunta que el estudiante ya vio.
@@ -135,7 +168,12 @@ function terminar() {
     else registrar(id, ok);
   });
   const r = resumen(S);
-  E.historial.unshift({ tipo: S.tipo, titulo: S.titulo, fecha: new Date().toISOString(), n: r.n, b: r.b, comp: r.comp });
+  E.historial.unshift({ tipo: S.tipo, titulo: S.titulo, fecha: new Date().toISOString(), n: r.n, b: r.b, comp: r.comp, min: r.min });
+  const nivelAntes = nivel().n;
+  S.xp = r.b * 10 + (r.n - r.b - r.sin) * 2 + 20 + (r.b === r.n ? 30 : 0); // acertar, intentar, terminar, perfecta
+  E.xp = (E.xp || 0) + S.xp;
+  S.subio = nivel().n > nivelAntes;
+  S.nuevos = revisarLogros();
   E.historial = E.historial.slice(0, 60);
   encolar(S, r); guardar(); ir('resultado');
 }
@@ -236,31 +274,51 @@ VISTAS.perfil = () => {
 
 VISTAS.inicio = () => {
   titulo('Saber 11 · Matemáticas');
-  const t = totales(), S = E.sesion, pend = S && !S.fin;
+  const t = totales(), S = E.sesion, pend = S && !S.fin, nv = nivel();
+  const total = BANCO.preguntas.length + OFICIAL.preguntas.length;
+  const sinVer = BANCO.preguntas.filter(q => !E.resp[q.id]).length + OFICIAL.preguntas.filter(q => !E.oficial[q.n]).length;
   vista(`
-  <div class="tarjeta saludo">
-    <b>Hola, ${esc(E.perfil.nombre.split(' ')[0])}</b> <span class="sub">· ${esc(E.perfil.curso)}</span>
+  <section class="hero">
+    <p class="hola">Hola, ${esc(E.perfil.nombre.split(' ')[0])} 👋</p>
+    <span class="curso">${esc(E.perfil.curso)}${CFG.docente ? ' · ' + esc(CFG.docente) : ''}</span>
+    <div class="nivel"><div class="insig">${nv.em}</div><div style="flex:1"><b>Nivel ${nv.n + 1} · ${nv.nombre}</b>
+      <div class="xp"><i style="width:${nv.avance}%"></i></div><small>${E.xp || 0} XP · faltan ${Math.max(0, nv.hasta - (E.xp || 0))} para subir</small></div></div>
     <div class="cifras">
-      <div class="cifra"><b>${racha()}</b><span>días seguidos</span></div>
+      <div class="cifra"><b>${racha()}🔥</b><span>días seguidos</span></div>
       <div class="cifra"><b>${t.n}</b><span>respondidas</span></div>
       <div class="cifra"><b>${t.n ? pct(t.a, t.n) + '%' : '–'}</b><span>aciertos</span></div>
     </div>
+  </section>
+  <div class="banco"><span class="grande">${total.toLocaleString('es-CO')}</span><p><b>preguntas en tu banco</b> (${BANCO.preguntas.length.toLocaleString('es-CO')} de práctica + ${OFICIAL.preguntas.length} oficiales).<br>Te quedan <b>${sinVer.toLocaleString('es-CO')}</b> sin ver. Cada lunes llegan nuevas.</p></div>
+  ${pend ? `<button class="cta" id="seguir"><span class="em">▶️</span><div><b>Continuar</b><span>${S.resp.filter(x => x !== null).length} de ${S.ids.length} respondidas · te quedan ${Math.max(0, Math.ceil(restante(S) / 60000))} min</span></div><span class="flecha">›</span></button>`
+         : `<button class="cta" id="practicar"><span class="em">🚀</span><div><b>Practicar ahora</b><span>10, 15 o 20 preguntas nuevas · 2,5 min c/u</span></div><span class="flecha">›</span></button>`}
+  <div class="menu">
+    <button class="opcion-menu c1" data-ir="temas"><span class="em">🎯</span><b>Por tema</b><span>Estadística, álgebra, geometría</span></button>
+    <button class="opcion-menu c2" id="ofi"><span class="em">🏛️</span><b>Oficiales ICFES</b><span>${OFICIAL.preguntas.length} reales, con procedimiento</span></button>
+    <button class="opcion-menu c3" data-ir="progreso"><span class="em">📈</span><b>Mi progreso</b><span>Dónde fallas más</span></button>
+    <button class="opcion-menu c4" data-ir="logros"><span class="em">🏅</span><b>Logros</b><span>${(E.logros || []).length} de ${LOGROS.length} desbloqueados</span></button>
+    ${pend ? `<button class="opcion-menu c5 grande" id="practicar"><span class="em">📝</span><div><b>Empezar otra práctica</b><br><span>La que tienes sin terminar se pierde</span></div></button>` : ''}
+    <button class="opcion-menu c5 grande" data-ir="acerca"><span class="em">ℹ️</span><div><b>Cómo funciona</b><br><span>Instalarla, tus datos y de dónde salen las preguntas</span></div></button>
   </div>
-  ${pend ? `<button class="opcion-menu grande" id="seguir"><span class="em">▶</span><div><b>Continuar: ${esc(S.titulo)}</b><br><span>${S.resp.filter(x => x !== null).length} de ${S.ids.length} respondidas · te quedan ${Math.max(0, Math.ceil(restante(S) / 60000))} min</span></div></button>` : ''}
-  <div class="menu" style="margin-top:10px">
-    <button class="opcion-menu grande" id="practicar"><span class="em">📝</span><div><b>Practicar</b><br><span>10, 15 o 20 preguntas nuevas · 2,5 min por pregunta</span></div></button>
-    <button class="opcion-menu" data-ir="temas"><span class="em">🎯</span><b>Por tema</b><span>Estadística, álgebra, geometría o competencia</span></button>
-    <button class="opcion-menu" id="ofi"><span class="em">🏛️</span><b>Oficiales ICFES</b><span>${OFICIAL.preguntas.length} preguntas reales publicadas</span></button>
-    <button class="opcion-menu" data-ir="progreso"><span class="em">📈</span><b>Mi progreso</b><span>Dónde fallas más</span></button>
-    <button class="opcion-menu" data-ir="acerca"><span class="em">ℹ️</span><b>Cómo funciona</b><span>Instalar, datos y fuentes</span></button>
-  </div>
-  <p class="descarga" id="descarga"></p>
-  ${CFG.docente ? `<p class="nota" style="text-align:center">${esc(CFG.docente)}</p>` : ''}`);
+  <p class="descarga" id="descarga"></p>`);
   $('#practicar').onclick = () => irNueva(null);
   $('#ofi').onclick = () => irNueva('oficial');
   if (pend) $('#seguir').onclick = () => ir('sesion');
   document.querySelectorAll('[data-ir]').forEach(b => b.onclick = () => ir(b.dataset.ir));
   pintarDescarga();
+};
+
+VISTAS.logros = () => {
+  titulo('Logros');
+  const nv = nivel(), tengo = E.logros || [];
+  vista(`
+  <section class="hero"><div class="nivel" style="margin-top:0"><div class="insig">${nv.em}</div><div style="flex:1"><b>Nivel ${nv.n + 1} · ${nv.nombre}</b>
+    <div class="xp"><i style="width:${nv.avance}%"></i></div><small>${E.xp || 0} XP</small></div></div></section>
+  <h2>Insignias</h2>
+  <div class="logros">${LOGROS.map(l => `<div class="logro ${tengo.includes(l.id) ? 'si' : ''}"><span class="em">${l.em}</span><b>${esc(l.t)}</b><small>${esc(l.d)}</small></div>`).join('')}</div>
+  <h2>Niveles</h2>
+  <div class="tarjeta"><ul class="lista">${NIVELES.map(([em, nom], k) => `<li><span style="font-size:1.4rem">${em}</span><div class="crece"><b>Nivel ${k + 1} · ${nom}</b><br><small>${xpNivel(k)} XP</small></div>${k <= nv.n ? '✅' : ''}</li>`).join('')}</ul></div>
+  <p class="nota">Ganas 10 XP por respuesta correcta, 2 por intentarlo, 20 por terminar y 30 extra si te salen todas bien.</p>`);
 };
 
 VISTAS.nueva = () => {
@@ -271,7 +329,7 @@ VISTAS.nueva = () => {
     <h2 style="margin-top:4px">${esc(filtro.et)}</h2>
     <p class="sub">${quedan ? `Tienes <b>${quedan}</b> preguntas que nunca has visto aquí.` : 'Ya viste todas las preguntas de esta parte. Cada lunes llegan nuevas.'}</p>
     <p><b>¿Cuántas preguntas quieres responder?</b></p>
-    ${TAMANOS.map(n => `<button class="btn ${n === 10 ? '' : 'sec'}" data-n="${n}" ${quedan ? '' : 'disabled'}>${n} preguntas · ${n * SEG_POR_PREGUNTA / 60} minutos</button>`).join('')}
+    <div class="tamanos">${TAMANOS.map(n => `<button class="tamano" data-n="${n}" ${quedan ? '' : 'disabled'}><b>${n}</b><div><strong>${n} preguntas</strong><br><span>⏱️ ${String(n * SEG_POR_PREGUNTA / 60).replace('.', ',')} minutos · hasta ${n * 10 + 20 + 30} XP</span></div></button>`).join('')}</div>
     <p class="nota">Tienes 2,5 minutos por pregunta. El tiempo corre aunque cierres la app y, si se acaba, la práctica se califica sola. Puedes cambiar tus respuestas hasta terminar; las respuestas correctas y el procedimiento se ven al final.</p>
     ${pend ? '<p class="nota"><b>Ojo:</b> tienes una práctica sin terminar. Si empiezas otra, esa se pierde.</p>' : ''}
   </div>`);
@@ -303,7 +361,7 @@ function htmlPregunta(S, k) {
     return `<div class="meta"><span class="chip">ICFES ${esc(q.fuente)} · pregunta ${q.num_original}</span></div>${imgs}
       <p class="tarea">Elige tu respuesta:</p>
       <div class="letras">${[0, 1, 2, 3].map(l => `<button class="op ${clase(l)}" data-l="${l}" ${ver ? 'disabled' : ''}>${LET[l]}</button>`).join('')}</div>
-      ${ver ? `<div class="fb ${marcada === q.clave ? 'ok' : 'mal'}"><p><b>${marcada === q.clave ? '¡Correcto!' : marcada === null ? 'Sin responder.' : 'Incorrecto.'}</b> La respuesta correcta es la <b>${LET[q.clave]}</b>.</p><p class="nota">El ICFES no publica la explicación de estas preguntas. Si no entiendes por qué, pregúntale a tu docente.</p></div>` : ''}`;
+      ${ver ? `<div class="fb ${marcada === q.clave ? 'ok' : 'mal'}"><p><b>${marcada === q.clave ? '¡Correcto!' : marcada === null ? 'Sin responder.' : 'Incorrecto.'}</b> La respuesta correcta es la <b>${LET[q.clave]}</b>.</p>${q.explicacion ? `<p><b>Procedimiento:</b> ${esc(q.explicacion)}</p>` : ''}</div>` : ''}`;
   }
   const tabla = q.tabla ? `<div class="tw"><table>${q.tabla.map((f, i) => '<tr>' + f.map(c => i ? `<td>${esc(c)}</td>` : `<th>${esc(c)}</th>`).join('') + '</tr>').join('')}</table></div>` : '';
   const fig = q.figura ? `<img class="fig ${ANCHAS.has(q.plantilla) ? '' : 'limite'}" src="banco/${q.figura.src}" width="${q.figura.w}" height="${q.figura.h}" alt="Figura de la pregunta">` : '';
@@ -385,7 +443,13 @@ VISTAS.resultado = () => {
   const msg = pct(r.b, r.n) >= 80 ? 'Excelente. Prueba con 20 preguntas o con un tema difícil.' : pct(r.b, r.n) >= 60 ? 'Vas bien. Repasa los temas en rojo.' : 'Hay que reforzar. Mira la explicación de cada error: ahí está el truco.';
   const temas = Object.entries(r.temasMal).sort((a, b) => b[1] - a[1]);
   vista(`
-  <div class="tarjeta puntaje"><span class="sub">${esc(S.titulo)}</span><b>${r.b} / ${r.n}</b><span>${pct(r.b, r.n)} % de aciertos · ${r.min} min</span><p class="sub">${msg}</p></div>
+  <div class="tarjeta puntaje"><span class="sub">${esc(S.titulo)}</span>
+    <div class="anillo" id="anillo"><div><b>${r.b}/${r.n}</b><span>${pct(r.b, r.n)} %</span></div></div>
+    <span class="nota">${r.min} min</span><br>${S.xp ? `<span class="ganado">+${S.xp} XP</span>` : ''}
+    <p class="sub">${msg}</p>
+    ${S.subio ? `<div class="nuevo-logro"><span class="em">${nivel().em}</span><div><b>¡Subiste al nivel ${nivel().n + 1}!</b><br><small>${nivel().nombre}</small></div></div>` : ''}
+    ${(S.nuevos || []).map(id => LOGROS.find(l => l.id === id)).filter(Boolean).map(l => `<div class="nuevo-logro"><span class="em">${l.em}</span><div style="text-align:left"><b>Nueva insignia: ${esc(l.t)}</b><br><small>${esc(l.d)}</small></div></div>`).join('')}
+  </div>
   ${esOficial(S) ? '' : `<div class="tarjeta"><h3 style="margin-top:0">Por competencia</h3>${Object.keys(NOMBRE_COMP).filter(c => r.comp[c]).map(c => barra(NOMBRE_COMP[c], ...r.comp[c])).join('')}
   <h3>Por componente</h3>${CONTENIDOS.filter(c => r.cont[c]).map(c => barra(c, ...r.cont[c])).join('')}</div>`}
   ${temas.length ? `<div class="tarjeta"><h3 style="margin-top:0">Temas para repasar</h3>${temas.length > 8 ? `<p class="sub">Los 8 con más errores de ${temas.length}.</p>` : ''}<ul class="lista">${temas.slice(0, 8).map(([t, k]) => `<li><div class="crece">${esc(t)}<br><small>${k} ${k > 1 ? 'errores' : 'error'}</small></div><button class="btn chico" data-t="${esc(t)}">Practicar</button></li>`).join('')}</ul></div>` : ''}
@@ -394,6 +458,8 @@ VISTAS.resultado = () => {
   ${CFG.hojaURL ? `<p class="nota" style="text-align:center">${E.cola.length ? 'El resultado se enviará a tu docente cuando haya internet.' : 'Resultado enviado a tu docente.'}</p>` : ''}
   <p class="nota" style="text-align:center">El porcentaje es de esta práctica; no equivale al puntaje oficial del ICFES, que se calcula con otro modelo.</p>`);
   $('#rev').onclick = () => { S.i = 0; guardar(); ir('sesion'); };
+  requestAnimationFrame(() => animarAnillo(pct(r.b, r.n)));
+  if (!S.celebrado && (pct(r.b, r.n) >= 70 || S.subio || (S.nuevos || []).length)) { S.celebrado = true; guardar(); confeti(); }
   $('#ini').onclick = () => ir('inicio');
   document.querySelectorAll('[data-t]').forEach(b => b.onclick = () => irNueva('tema', b.dataset.t));
 };
@@ -445,6 +511,29 @@ VISTAS.acerca = () => {
   };
 };
 
+function animarAnillo(meta) {
+  const el = $('#anillo'); if (!el) return;
+  const t0 = performance.now();
+  const paso = t => { const p = Math.min(1, (t - t0) / 900), e = 1 - Math.pow(1 - p, 3); el.style.setProperty('--p', (meta * e).toFixed(1)); if (p < 1) requestAnimationFrame(paso); };
+  requestAnimationFrame(paso);
+}
+function confeti() {
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const c = document.createElement('canvas'); c.id = 'confeti'; document.body.appendChild(c);
+  const x = c.getContext('2d'), W = c.width = innerWidth * devicePixelRatio, H = c.height = innerHeight * devicePixelRatio;
+  const col = ['#a3e635', '#22d3ee', '#ec4899', '#f97316', '#fbbf24', '#8b5cf6'];
+  const ps = Array.from({ length: 140 }, () => ({ x: W / 2 + (Math.random() - .5) * W * .3, y: H * .35, vx: (Math.random() - .5) * 18 * devicePixelRatio, vy: (-Math.random() * 16 - 6) * devicePixelRatio,
+    r: (4 + Math.random() * 5) * devicePixelRatio, c: col[Math.floor(Math.random() * col.length)], g: Math.random() * Math.PI }));
+  const t0 = performance.now();
+  const paso = t => {
+    x.clearRect(0, 0, W, H);
+    for (const p of ps) { p.vy += .55 * devicePixelRatio; p.x += p.vx; p.y += p.vy; p.vx *= .99; p.g += .2;
+      x.save(); x.translate(p.x, p.y); x.rotate(p.g); x.fillStyle = p.c; x.fillRect(-p.r, -p.r / 2, p.r * 2, p.r); x.restore(); }
+    if (t - t0 < 2600) requestAnimationFrame(paso); else c.remove();
+  };
+  requestAnimationFrame(paso);
+}
+
 /* ---------------------------------------------------------------- sin internet */
 let instalador = null;
 addEventListener('beforeinstallprompt', e => { e.preventDefault(); instalador = e; });
@@ -492,8 +581,10 @@ function registrarSW() {
       });
     });
   }).catch(() => {});
+  // Solo recarga cuando una versión nueva reemplaza a otra; en la primera visita no hay nada que recargar.
+  const habia = !!navigator.serviceWorker.controller;
   let recargando = false;
-  navigator.serviceWorker.addEventListener('controllerchange', () => { if (!recargando) { recargando = true; location.reload(); } });
+  navigator.serviceWorker.addEventListener('controllerchange', () => { if (habia && !recargando) { recargando = true; location.reload(); } });
 }
 
 /* ---------------------------------------------------------------- arranque */
