@@ -1,0 +1,53 @@
+# Arma y publica la app. Corre sola cada lunes (banco de preguntas nuevo),
+# cada vez que cambia el código y cuando se oprime "Run workflow".
+name: Publicar app
+on:
+  schedule:
+    - cron: "0 10 * * 1"   # lunes 5:00 a. m. hora de Colombia
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write   # solo para anotar la fecha de publicación (ver el último paso)
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: true
+jobs:
+  construir:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r generador/requirements.txt pillow
+      - name: Auditoría completa de las plantillas
+        run: python -m icfes_mate.auditoria 300
+        working-directory: generador
+      - name: Armar la app con preguntas nuevas de esta semana
+        run: python construir_app.py --generador generador --oficial banco_oficial --salida _site --semilla "$(date +%G%V)"
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      # GitHub apaga las tareas programadas de un repositorio público tras 60 días sin cambios.
+      # Anotar cada publicación cuenta como cambio y la mantiene viva sin que nadie haga nada.
+      - name: Anotar la publicación
+        if: github.event_name == 'schedule'
+        run: |
+          mkdir -p registro
+          echo "$(date -u +%F) $(grep -o '"version":"[^"]*' _site/banco/banco.json | cut -d'"' -f4)" >> registro/publicaciones.txt
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add registro/publicaciones.txt
+          git commit -m "Banco semanal publicado" && git push || true
+  publicar:
+    needs: construir
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@v4

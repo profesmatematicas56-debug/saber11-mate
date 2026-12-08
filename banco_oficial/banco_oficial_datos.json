@@ -1,0 +1,766 @@
+{
+ "resumen": {
+  "total": 67,
+  "por_fuente": {
+   "2019": 49,
+   "2026": 18
+  },
+  "repetidas_2026_en_2019": {
+   "2": 2,
+   "3": 3,
+   "4": 4,
+   "5": 5,
+   "6": 6,
+   "9": 9,
+   "10": 10,
+   "11": 11,
+   "12": 12,
+   "13": 13,
+   "14": 14,
+   "16": 16,
+   "19": 19,
+   "20": 20,
+   "22": 22,
+   "23": 23,
+   "25": 25,
+   "26": 26,
+   "27": 27,
+   "28": 28,
+   "29": 29,
+   "30": 30,
+   "32": 33,
+   "33": 32,
+   "37": 37,
+   "40": 40,
+   "42": 41,
+   "43": 42,
+   "45": 46,
+   "47": 48,
+   "48": 47,
+   "49": 49
+  },
+  "partes_web": [
+   22,
+   23,
+   22
+  ]
+ },
+ "preguntas": [
+  {
+   "numero": 1,
+   "pagina": 5,
+   "imagen": "c2019_p01.png",
+   "continua": false,
+   "fuente": "2019",
+   "cita": "ICFES, Cuadernillo de preguntas Saber 11.° Prueba de Matemáticas (publicado en 2018)",
+   "clave": "A"
+  },
+  {
+   "numero": 2,
+   "pagina": 5,
+   "imagen": "c2019_p02.png",
+   "continua": false,
+   "fuente": "2019",
+   "cita": "ICFES, Cuadernillo de preguntas Saber 11.° Prueba de Matemáticas (publicado en 2018)",
+   "clave": "C",
+   "tambien_en": [
+    "2026, pregunta 2"
+   ]
+  },
+  {
+   "numero": 3,
+   "pagina": 6,
+   "imagen": "c2019_p03.png",
+   "continua": false,
+   "fuente": "2019",
+   "cita": "ICFES, Cuadernillo de preguntas Saber 11.° Prueba de Matemáticas (publicado en 2018)",
+   "clave": "B",
+   "tambien_en": [
+    "2026, pregunta 3"
+   ]
+  },
+  {
+   "numero": 4,
+   "pagina": 6,
+   "imagen": "c2019_p04.png",
+   "continua": false,
+   "contexto": "c2019_contexto_4a6.png",
+   "fuente": "2019",
+   "cita": "ICFES, Cuadernillo de preguntas Saber 11.° Prueba de Matemáticas (publicado en 2018)",
+   "clave": "C",
+   "tambien_en": [
+    "2026, pregunta 4"
+   ]
+  },
+  {
+   "numero": 5,
+   "pagina": 6,
+   "imagen": "c2019_p05.png",
+   "continua": false,
+   "contexto": "c2019_contexto_4a6.png",
+   "fuente": "2019",
+   "cita": "ICFES, Cuadernillo de preguntas Saber 11.° Prueba de Matemáticas (publicado en 2018)",
+   "clave": "B",
+   "tambien_en": [
+    "2026, pregunta 5"
+   ]
+  },
+  {
+   "numero": 6,
+   "pagina": 7,
+   "imagen": "c2019_p06.png",
+   "continua": false,
+   "contexto": "c2019_contexto_4a6.png",
+   "fuente": "2019",
+   "cita": "ICFES, Cuadernillo de preguntas Saber 11.° Prueba de Matemáticas (publicado en 2018)",
+   "clave": "D",
+   "tambien_en": [
+    "2026, pregunta 6"
+   ]
+  },
+  {
+   "numero": 7,
+   "pagina": 7,
+   "imagen": "c2019_p07.png",
+   "continua": false,
+   "contexto": "c2019_contexto_7a8.png",
+   "fuente": "2019",
+   "cita": "ICFES, Cuadernillo de preguntas Saber 11.° Prueba de Matemáticas (publicado en 2018)",
+   "clave": "B"
+  },
+  {
+   "numero": 8,
+   "pagina": 8,
+   "imagen": "c2019_p08.png",
+   "continua": false,
+   "contexto": "c2019_contexto_7a8.png",
+   "fuente": "2019",
+   "cita": "ICFES, Cuadernillo de preguntas Saber 11.° Prueba de Matemáticas (publicado en 2018)",
+   "clave": "D"
+  },
+  {
+   "numero": 9,
+   "pagina": 8,
+   "imagen": "c2019_p09.png",
+   "continua": false,
+   "contexto": "c2019_contexto_9a13.png",
+   "fuente": "2019",
+   "cita": "ICFES, Cuadernillo de preguntas Saber 11.° Prueba de Matemáticas (publicado en 2018)",
+   "clave": "C",
+   "tambien_en": [
+    "2026, pregunta 9"
+   ]
+  },
+  {
+   "numero": 10,
+   "pagina": 8,
+   "imagen": "c2019_p10.png",
+   "continua": false,
+   "contexto": "c2019_contexto_9a13.png",
+   "fuente": "2019",
+   "cita": "ICFES, Cuadernillo de preguntas Saber 11.° Prueba de Matemáticas (publicado en 2018)",
+   "clave": "C",
+   "tambien_en": [
+    "2026, pregunta 10"
+   ]
+  },
+  {
+   "numero": 11,
+   "pagina": 9,
+   "imagen": "c2019_p11.png",
+   "continua": false,
+   "contexto": "c2019_contexto_9a13.png",
+   "fuente": "2019",
+   "cita": "ICFES, Cuadernillo de preguntas Saber 11.° Prueba de Matemáticas (publicado en 2018)",
+   "clave": "B",
+   "tambien_en": [
+    "2026, pregunta 11"
+   ]
+  },
+  {
+   "numero": 12,
+   "pagina": 9,
+   "imagen": "c2019_p12.png",
+   "continua": false,
+   "contexto": "c2019_contexto_9a13.png",
+   "fuente": "2019",
+   "cita": "ICFES, Cuadernillo de preguntas Saber 11.° Prueba de Matemáticas (publicado en 2018)",
+   "clave": "B",
+   "tambien_en": [
+    "2026, pregunta 12"
+   ]
+  },
+  {
+   "numero": 13,
+   "pagina": 9,
+   "imagen": "c2019_p13.png",
+   "continua": false,
+   "contexto": "c2019_contexto_9a13.png",
+   "fuente": "2019",
+   "cita": "ICFES, Cuadernillo de preguntas Saber 11.° Prueba de Matemáticas (publicado en 2018)",
+   "clave": "D",
+   "tambien_en": [
+    "2026, pregunta 13"
+   ]
+  },
+  {
+   "numero": 14,
+   "pagina": 10,
+   "imagen": "c2019_p14.png",
+   "continua": false,
+   "fuente": "2019",
+   "cita": "ICFES, Cuadernillo de preguntas Saber 11.° Prueba de Matemáticas (publicado en 2018)",
+   "clave": "B",
+   "tambien_en": [
+    "2026, pregunta 14"
+   ]
+  },
+  {
+   "numero": 15,
+   "pagina": 10,
+   "imagen": "c2019_p15.png",
+   "continua": false,
+   "fuente": "2019",
+   "cita": "ICFES, Cuadernillo de preguntas Saber 11.° Prueba de Matemáticas (publicado en 2018)",
+   "clave": "A"
+  },
+  {
+   "numero": 16,
+   "pagina": 10,
+   "imagen": "c2019_p16.png",
+   "continua": false,
+   "fuente": "2019",
+   "cita": "ICFES, Cuadernillo de preguntas Saber 11.° Prueba de Matemáticas (publicado en 2018)",
+   "clave": "D",
+   "tambien_en": [
+    "2026, pregunta 16"
+   ]
+  },
+  {
+   "numero": 17,
+   "pagina": 11,
+   "imagen": "c2019_p17.png",
+   "continua": false,
+   "fuente": "2019",
+   "cita": "ICFES, Cuadernillo de preguntas Saber 11.° Prueba de Matemáticas (publicado en 2018)",
+   "clave": "B"
+  },
+  {
+   "numero": 18,
+   "pagina": 11,
+   "imagen": "c2019_p18.png",
+   "continua": false,
+   "fuente": "2019",
+   "cita": "ICFES, Cuadernillo de preguntas Saber 11.° Prueba de Matemáticas (publicado en 2018)",
+   "clave": "D"
+  },
+  {
+   "numero": 19,
+   "pagina": 12,
+   "imagen": "c2019_p19.png",
+   "continua": false,
+   "fuente": "2019",
+   "cita": "ICFES, Cuadernillo de preguntas Saber 11.° Prueba de Matemáticas (publicado en 2018)",
+   "clave": "B",
+   "tambien_en": [
+    "2026, pregunta 19"
+   ]
+  },
+  {
+   "numero": 20,
+   "pagina": 12,
+   "imagen": "c2019_p20.png",
+   "continua": false,
+   "fuente": "2019",
+   "cita": "ICFES, Cuadernillo de preguntas Saber 11.° Prueba de Matemáticas (publicado en 2018)",
+   "clave": "A",
+   "tambien_en": [
+    "2026, pregunta 20"
+   ]
+  },
+  {
+   "numero": 21,
+   "pagina": 12,
+   "imagen": "c2019_p21.png",
+   "continua": false,
+   "fuente": "2019",
+   "cita": "ICFES, Cuadernillo de preguntas Saber 11.° Prueba de Matemáticas (publicado en 2018)",
+   "clave": "C"
+  },
+  {
+   "numero": 22,
+   "pagina": 13,
+   "imagen": "c2019_p22.png",
+   "continua": false,
+   "fuente": "2019",
+   "cita": "ICFES, Cuadernillo de preguntas Saber 11.° Prueba de Matemáticas (publicado en 2018)",
+   "clave": "C",
+   "tambien_en": [
+    "2026, pregunta 22"
+   ]
+  },
+  {
+   "numero": 23,
+   "pagina": 13,
+   "imagen": "c2019_p23.png",
+   "continua": false,
+   "fuente": "2019",
+   "cita": "ICFES, Cuadernillo de preguntas Saber 11.° Prueba de Matemáticas (publicado en 2018)",
+   "clave": "B",
+   "tambien_en": [
+    "2026, pregunta 23"
+   ]
+  },
+  {
+   "numero": 24,
+   "pagina": 13,
+   "imagen": "c2019_p24.png",
+   "continua": false,
+   "fuente": "2019",
+   "cita": "ICFES, Cuadernillo de preguntas Saber 11.° Prueba de Matemáticas (publicado en 2018)",
+   "clave": "C"
+  },
+  {
+   "numero": 25,
+   "pagina": 14,
+   "imagen": "c2019_p25.png",
+   "continua": false,
+   "fuente": "2019",
+   "cita": "ICFES, Cuadernillo de preguntas Saber 11.° Prueba de Matemáticas (publicado en 2018)",
+   "clave": "A",
+   "tambien_en": [
+    "2026, pregunta 25"
+   ]
+  },
+  {
+   "numero": 26,
+   "pagina": 14,
+   "imagen": "c2019_p26.png",
+   "continua": false,
+   "fuente": "2019",
+   "cita": "ICFES, Cuadernillo de preguntas Saber 11.° Prueba de Matemáticas (publicado en 2018)",
+   "clave": "C",
+   "tambien_en": [
+    "2026, pregunta 26"
+   ]
+  },
+  {
+   "numero": 27,
+   "pagina": 14,
+   "imagen": "c2019_p27.png",
+   "continua": false,
+   "fuente": "2019",
+   "cita": "ICFES, Cuadernillo de preguntas Saber 11.° Prueba de Matemáticas (publicado en 2018)",
+   "clave": "A",
+   "tambien_en": [
+    "2026, pregunta 27"
+   ]
+  },
+  {
+   "numero": 28,
+   "pagina": 15,
+   "imagen": "c2019_p28.png",
+   "continua": false,
+   "fuente": "2019",
+   "cita": "ICFES, Cuadernillo de preguntas Saber 11.° Prueba de Matemáticas (publicado en 2018)",
+   "clave": "A",
+   "tambien_en": [
+    "2026, pregunta 28"
+   ]
+  },
+  {
+   "numero": 29,
+   "pagina": 15,
+   "imagen": "c2019_p29.png",
+   "continua": false,
+   "fuente": "2019",
+   "cita": "ICFES, Cuadernillo de preguntas Saber 11.° Prueba de Matemáticas (publicado en 2018)",
+   "clave": "C",
+   "tambien_en": [
+    "2026, pregunta 29"
+   ]
+  },
+  {
+   "numero": 30,
+   "pagina": 16,
+   "imagen": "c2019_p30.png",
+   "continua": false,
+   "fuente": "2019",
+   "cita": "ICFES, Cuadernillo de preguntas Saber 11.° Prueba de Matemáticas (publicado en 2018)",
+   "clave": "B",
+   "tambien_en": [
+    "2026, pregunta 30"
+   ]
+  },
+  {
+   "numero": 31,
+   "pagina": 16,
+   "imagen": "c2019_p31.png",
+   "continua": false,
+   "fuente": "2019",
+   "cita": "ICFES, Cuadernillo de preguntas Saber 11.° Prueba de Matemáticas (publicado en 2018)",
+   "clave": "B"
+  },
+  {
+   "numero": 32,
+   "pagina": 17,
+   "imagen": "c2019_p32.png",
+   "continua": false,
+   "fuente": "2019",
+   "cita": "ICFES, Cuadernillo de preguntas Saber 11.° Prueba de Matemáticas (publicado en 2018)",
+   "clave": "D",
+   "tambien_en": [
+    "2026, pregunta 33"
+   ]
+  },
+  {
+   "numero": 33,
+   "pagina": 17,
+   "imagen": "c2019_p33.png",
+   "continua": false,
+   "fuente": "2019",
+   "cita": "ICFES, Cuadernillo de preguntas Saber 11.° Prueba de Matemáticas (publicado en 2018)",
+   "clave": "B",
+   "tambien_en": [
+    "2026, pregunta 32"
+   ]
+  },
+  {
+   "numero": 34,
+   "pagina": 18,
+   "imagen": "c2019_p34.png",
+   "continua": false,
+   "contexto": "c2019_contexto_34a35.png",
+   "fuente": "2019",
+   "cita": "ICFES, Cuadernillo de preguntas Saber 11.° Prueba de Matemáticas (publicado en 2018)",
+   "clave": "B"
+  },
+  {
+   "numero": 35,
+   "pagina": 18,
+   "imagen": "c2019_p35.png",
+   "continua": false,
+   "contexto": "c2019_contexto_34a35.png",
+   "fuente": "2019",
+   "cita": "ICFES, Cuadernillo de preguntas Saber 11.° Prueba de Matemáticas (publicado en 2018)",
+   "clave": "C"
+  },
+  {
+   "numero": 36,
+   "pagina": 19,
+   "imagen": "c2019_p36.png",
+   "continua": false,
+   "fuente": "2019",
+   "cita": "ICFES, Cuadernillo de preguntas Saber 11.° Prueba de Matemáticas (publicado en 2018)",
+   "clave": "B"
+  },
+  {
+   "numero": 37,
+   "pagina": 19,
+   "imagen": "c2019_p37.png",
+   "continua": false,
+   "fuente": "2019",
+   "cita": "ICFES, Cuadernillo de preguntas Saber 11.° Prueba de Matemáticas (publicado en 2018)",
+   "clave": "B",
+   "tambien_en": [
+    "2026, pregunta 37"
+   ]
+  },
+  {
+   "numero": 38,
+   "pagina": 20,
+   "imagen": "c2019_p38.png",
+   "continua": false,
+   "contexto": "c2019_contexto_38a39.png",
+   "fuente": "2019",
+   "cita": "ICFES, Cuadernillo de preguntas Saber 11.° Prueba de Matemáticas (publicado en 2018)",
+   "clave": "C"
+  },
+  {
+   "numero": 39,
+   "pagina": 21,
+   "imagen": "c2019_p39.png",
+   "continua": false,
+   "contexto": "c2019_contexto_38a39.png",
+   "fuente": "2019",
+   "cita": "ICFES, Cuadernillo de preguntas Saber 11.° Prueba de Matemáticas (publicado en 2018)",
+   "clave": "D"
+  },
+  {
+   "numero": 40,
+   "pagina": 21,
+   "imagen": "c2019_p40.png",
+   "continua": false,
+   "fuente": "2019",
+   "cita": "ICFES, Cuadernillo de preguntas Saber 11.° Prueba de Matemáticas (publicado en 2018)",
+   "clave": "B",
+   "tambien_en": [
+    "2026, pregunta 40"
+   ]
+  },
+  {
+   "numero": 41,
+   "pagina": 22,
+   "imagen": "c2019_p41.png",
+   "continua": false,
+   "fuente": "2019",
+   "cita": "ICFES, Cuadernillo de preguntas Saber 11.° Prueba de Matemáticas (publicado en 2018)",
+   "clave": "D",
+   "tambien_en": [
+    "2026, pregunta 42"
+   ]
+  },
+  {
+   "numero": 42,
+   "pagina": 23,
+   "imagen": "c2019_p42.png",
+   "continua": false,
+   "fuente": "2019",
+   "cita": "ICFES, Cuadernillo de preguntas Saber 11.° Prueba de Matemáticas (publicado en 2018)",
+   "clave": "B",
+   "tambien_en": [
+    "2026, pregunta 43"
+   ]
+  },
+  {
+   "numero": 43,
+   "pagina": 24,
+   "imagen": "c2019_p43.png",
+   "continua": false,
+   "contexto": "c2019_contexto_43a45.png",
+   "fuente": "2019",
+   "cita": "ICFES, Cuadernillo de preguntas Saber 11.° Prueba de Matemáticas (publicado en 2018)",
+   "clave": "B"
+  },
+  {
+   "numero": 44,
+   "pagina": 24,
+   "imagen": "c2019_p44.png",
+   "continua": false,
+   "contexto": "c2019_contexto_43a45.png",
+   "fuente": "2019",
+   "cita": "ICFES, Cuadernillo de preguntas Saber 11.° Prueba de Matemáticas (publicado en 2018)",
+   "clave": "B"
+  },
+  {
+   "numero": 45,
+   "pagina": 25,
+   "imagen": "c2019_p45.png",
+   "continua": false,
+   "contexto": "c2019_contexto_43a45.png",
+   "fuente": "2019",
+   "cita": "ICFES, Cuadernillo de preguntas Saber 11.° Prueba de Matemáticas (publicado en 2018)",
+   "clave": "D"
+  },
+  {
+   "numero": 46,
+   "pagina": 25,
+   "imagen": "c2019_p46.png",
+   "continua": false,
+   "fuente": "2019",
+   "cita": "ICFES, Cuadernillo de preguntas Saber 11.° Prueba de Matemáticas (publicado en 2018)",
+   "clave": "D",
+   "tambien_en": [
+    "2026, pregunta 45"
+   ]
+  },
+  {
+   "numero": 47,
+   "pagina": 25,
+   "imagen": "c2019_p47.png",
+   "continua": false,
+   "fuente": "2019",
+   "cita": "ICFES, Cuadernillo de preguntas Saber 11.° Prueba de Matemáticas (publicado en 2018)",
+   "clave": "B",
+   "tambien_en": [
+    "2026, pregunta 48"
+   ]
+  },
+  {
+   "numero": 48,
+   "pagina": 25,
+   "imagen": "c2019_p48.png",
+   "continua": false,
+   "fuente": "2019",
+   "cita": "ICFES, Cuadernillo de preguntas Saber 11.° Prueba de Matemáticas (publicado en 2018)",
+   "clave": "D",
+   "tambien_en": [
+    "2026, pregunta 47"
+   ]
+  },
+  {
+   "numero": 49,
+   "pagina": 26,
+   "imagen": "c2019_p49.png",
+   "continua": false,
+   "fuente": "2019",
+   "cita": "ICFES, Cuadernillo de preguntas Saber 11.° Prueba de Matemáticas (publicado en 2018)",
+   "clave": "D",
+   "tambien_en": [
+    "2026, pregunta 49"
+   ]
+  },
+  {
+   "numero": 1,
+   "pagina": 6,
+   "imagen": "c2026_p01.png",
+   "continua": false,
+   "fuente": "2026",
+   "cita": "ICFES, Cuadernillo de preguntas Saber 11.° Prueba Matemáticas 2026",
+   "clave": "B"
+  },
+  {
+   "numero": 7,
+   "pagina": 9,
+   "imagen": "c2026_p07.png",
+   "continua": false,
+   "fuente": "2026",
+   "cita": "ICFES, Cuadernillo de preguntas Saber 11.° Prueba Matemáticas 2026",
+   "clave": "C"
+  },
+  {
+   "numero": 8,
+   "pagina": 9,
+   "imagen": "c2026_p08.png",
+   "continua": false,
+   "fuente": "2026",
+   "cita": "ICFES, Cuadernillo de preguntas Saber 11.° Prueba Matemáticas 2026",
+   "clave": "C"
+  },
+  {
+   "numero": 15,
+   "pagina": 13,
+   "imagen": "c2026_p15.png",
+   "continua": false,
+   "fuente": "2026",
+   "cita": "ICFES, Cuadernillo de preguntas Saber 11.° Prueba Matemáticas 2026",
+   "clave": "C"
+  },
+  {
+   "numero": 17,
+   "pagina": 14,
+   "imagen": "c2026_p17.png",
+   "continua": false,
+   "fuente": "2026",
+   "cita": "ICFES, Cuadernillo de preguntas Saber 11.° Prueba Matemáticas 2026",
+   "clave": "D"
+  },
+  {
+   "numero": 18,
+   "pagina": 15,
+   "imagen": "c2026_p18.png",
+   "continua": false,
+   "fuente": "2026",
+   "cita": "ICFES, Cuadernillo de preguntas Saber 11.° Prueba Matemáticas 2026",
+   "clave": "C"
+  },
+  {
+   "numero": 21,
+   "pagina": 16,
+   "imagen": "c2026_p21.png",
+   "continua": false,
+   "fuente": "2026",
+   "cita": "ICFES, Cuadernillo de preguntas Saber 11.° Prueba Matemáticas 2026",
+   "clave": "A"
+  },
+  {
+   "numero": 24,
+   "pagina": 18,
+   "imagen": "c2026_p24.png",
+   "continua": false,
+   "fuente": "2026",
+   "cita": "ICFES, Cuadernillo de preguntas Saber 11.° Prueba Matemáticas 2026",
+   "clave": "D"
+  },
+  {
+   "numero": 31,
+   "pagina": 22,
+   "imagen": "c2026_p31.png",
+   "continua": false,
+   "fuente": "2026",
+   "cita": "ICFES, Cuadernillo de preguntas Saber 11.° Prueba Matemáticas 2026",
+   "clave": "B"
+  },
+  {
+   "numero": 34,
+   "pagina": 24,
+   "imagen": "c2026_p34.png",
+   "continua": false,
+   "fuente": "2026",
+   "cita": "ICFES, Cuadernillo de preguntas Saber 11.° Prueba Matemáticas 2026",
+   "clave": "C"
+  },
+  {
+   "numero": 35,
+   "pagina": 24,
+   "imagen": "c2026_p35.png",
+   "continua": false,
+   "fuente": "2026",
+   "cita": "ICFES, Cuadernillo de preguntas Saber 11.° Prueba Matemáticas 2026",
+   "clave": "B"
+  },
+  {
+   "numero": 36,
+   "pagina": 25,
+   "imagen": "c2026_p36.png",
+   "continua": false,
+   "fuente": "2026",
+   "cita": "ICFES, Cuadernillo de preguntas Saber 11.° Prueba Matemáticas 2026",
+   "clave": "C"
+  },
+  {
+   "numero": 38,
+   "pagina": 25,
+   "imagen": "c2026_p38.png",
+   "continua": false,
+   "fuente": "2026",
+   "cita": "ICFES, Cuadernillo de preguntas Saber 11.° Prueba Matemáticas 2026",
+   "clave": "C"
+  },
+  {
+   "numero": 39,
+   "pagina": 26,
+   "imagen": "c2026_p39.png",
+   "continua": false,
+   "fuente": "2026",
+   "cita": "ICFES, Cuadernillo de preguntas Saber 11.° Prueba Matemáticas 2026",
+   "clave": "C"
+  },
+  {
+   "numero": 41,
+   "pagina": 27,
+   "imagen": "c2026_p41.png",
+   "continua": false,
+   "fuente": "2026",
+   "cita": "ICFES, Cuadernillo de preguntas Saber 11.° Prueba Matemáticas 2026",
+   "clave": "B"
+  },
+  {
+   "numero": 44,
+   "pagina": 29,
+   "imagen": "c2026_p44.png",
+   "continua": false,
+   "fuente": "2026",
+   "cita": "ICFES, Cuadernillo de preguntas Saber 11.° Prueba Matemáticas 2026",
+   "clave": "B"
+  },
+  {
+   "numero": 46,
+   "pagina": 30,
+   "imagen": "c2026_p46.png",
+   "continua": false,
+   "fuente": "2026",
+   "cita": "ICFES, Cuadernillo de preguntas Saber 11.° Prueba Matemáticas 2026",
+   "clave": "C"
+  },
+  {
+   "numero": 50,
+   "pagina": 32,
+   "imagen": "c2026_p50.png",
+   "continua": false,
+   "fuente": "2026",
+   "cita": "ICFES, Cuadernillo de preguntas Saber 11.° Prueba Matemáticas 2026",
+   "clave": "A"
+  }
+ ]
+}
