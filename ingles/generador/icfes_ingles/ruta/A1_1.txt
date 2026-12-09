@@ -1,0 +1,101 @@
+# RUTA MCER · Formato
+# NIVEL: código | título                      (una vez por archivo)
+# LECCIÓN: título | tema gramatical | vocabulario
+# V: palabra en inglés = traducción           (vocabulario, mínimo 6)
+# S: oración en inglés = traducción           (oraciones, mínimo 8; || separa otra versión en inglés igual de válida)
+# G: oración con {*correcta|opción|opción :: explicación}   (gramática, mínimo 3)
+# Reglas de autor: oraciones cortas (máximo 12 palabras), solo vocabulario del nivel o de niveles anteriores.
+
+NIVEL: A1.1 | Primeros pasos
+
+LECCIÓN: Hello! | Verb to be | Greetings
+V: hello = hola
+V: goodbye = adiós
+V: name = nombre
+V: friend = amigo
+V: teacher = profesor
+V: student = estudiante
+V: fine = bien
+V: thanks = gracias
+S: Hello, my name is Ana. = Hola, mi nombre es Ana.
+S: I am a student. = Yo soy estudiante.
+S: She is my teacher. = Ella es mi profesora.
+S: We are friends. = Nosotros somos amigos.
+S: How are you? = ¿Cómo estás?
+S: I am fine, thanks. = Estoy bien, gracias.
+S: He is not my brother. = Él no es mi hermano.
+S: They are in the classroom. = Ellos están en el salón.
+S: Are you from Colombia? = ¿Eres de Colombia?
+S: Goodbye, see you tomorrow. = Adiós, nos vemos mañana.
+G: I {*am|is|are :: Con "I" siempre va "am".} fifteen years old.
+G: My friends {*are|is|am :: Sujeto plural: "are".} at school.
+G: Laura {*isn't|aren't|am not :: "Laura" es ella (tercera persona singular): "is not" = "isn't".} here today.
+G: {*Is|Are|Am :: Pregunta con "he/she/it": "Is".} he your teacher?
+
+LECCIÓN: Me and you | Subject pronouns | Personal information
+V: I = yo
+V: you = tú / ustedes
+V: he = él
+V: she = ella
+V: it = eso / ello (cosas y animales)
+V: we = nosotros
+V: they = ellos / ellas
+V: old = viejo / de edad
+S: I am sixteen years old. = Tengo dieciséis años.
+S: She is from Cali. = Ella es de Cali.
+S: It is a small dog. = Es un perro pequeño.
+S: They are my classmates. = Ellos son mis compañeros de clase.
+S: We are in grade eleven. = Estamos en grado once.
+S: He is a good student. = Él es un buen estudiante.
+S: You are very kind. = Eres muy amable.
+S: My phone number is three, one, five. = Mi número de teléfono es tres, uno, cinco.
+G: Carlos is my cousin. {*He|She|It :: Carlos es hombre: "he".} is twelve.
+G: Maria and I are sisters. {*We|They|You :: "Maria y yo" = nosotras: "we".} live in Pasto.
+G: This is my cat. {*It|He|They :: Para animales y cosas se usa "it".} is black.
+G: The books are new. {*They|It|We :: "The books" es plural: "they".} are on the table.
+
+LECCIÓN: A or an? | Articles and plurals | Classroom objects
+V: book = libro
+V: pencil = lápiz
+V: eraser = borrador
+V: notebook = cuaderno
+V: desk = pupitre
+V: board = tablero
+V: bag = maleta / bolso
+V: chair = silla
+S: It is a pencil. = Es un lápiz.
+S: It is an eraser. = Es un borrador.
+S: The book is on the desk. = El libro está en el pupitre.
+S: I have two notebooks. = Tengo dos cuadernos.
+S: There are three chairs. = Hay tres sillas.
+S: The board is white. = El tablero es blanco.
+S: This is an orange bag. = Este es un bolso naranja.
+S: The children are in the park. = Los niños están en el parque.
+G: She has {*an|a|the :: Antes de sonido vocal ("apple") se usa "an".} apple in her bag.
+G: I have {*a|an|two :: Antes de sonido consonante ("ruler") se usa "a"; "two" pediría plural.} ruler.
+G: There are five {*boxes|boxs|box :: Palabras que terminan en -x forman el plural con -es.} on the floor.
+G: Look at the {*children|childs|childrens :: "Child" tiene plural irregular: "children".} in the photo.
+
+LECCIÓN: My family | Verb to be + possessives | Family, colors, numbers, animals
+V: mother = mamá
+V: father = papá
+V: sister = hermana
+V: brother = hermano
+V: grandmother = abuela
+V: dog = perro
+V: bird = pájaro
+V: blue = azul
+V: green = verde
+V: twenty = veinte
+S: My mother is a nurse. = Mi mamá es enfermera.
+S: My father is forty years old. = Mi papá tiene cuarenta años.
+S: I have one brother and two sisters. = Tengo un hermano y dos hermanas.
+S: Her name is Sofia. = Su nombre (de ella) es Sofía.
+S: His dog is brown. = Su perro (de él) es café.
+S: Our house is green. = Nuestra casa es verde.
+S: The bird is yellow and blue. = El pájaro es amarillo y azul.
+S: My grandmother has twenty cats. = Mi abuela tiene veinte gatos.
+G: This is my sister. {*Her|His|She :: Posesivo de ella: "her".} name is Camila.
+G: Pedro loves {*his|her|he :: Posesivo de él: "his".} bike.
+G: We visit {*our|we|us :: Posesivo de "we": "our".} grandparents on Sundays.
+G: My parents {*are|is|am :: "My parents" es plural: "are".} teachers.

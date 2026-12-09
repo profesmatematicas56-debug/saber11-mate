@@ -12,6 +12,7 @@ from pathlib import Path
 
 from .auditoria import auditar
 from .formato import PARTES, PESOS, SIMULACRO_55, leer_todo
+from . import ruta as RUTA
 
 
 def main():
@@ -39,6 +40,11 @@ def main():
     sal.mkdir(parents=True, exist_ok=True)
     (sal / 'banco.json').write_text(json.dumps(salida, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
     print('banco.json:', len(preguntas), 'preguntas,', len(banco['bloques']), 'bloques')
+    niveles = RUTA.leer()
+    e2, _ = RUTA.auditar(niveles)
+    if e2:
+        sys.exit('No se exporta: la auditoría de la ruta encontró errores.')
+    (sal / 'ruta.json').write_text(json.dumps(dict(version=salida['version'], niveles=niveles), ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
 
 
 if __name__ == '__main__':

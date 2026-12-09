@@ -1,0 +1,79 @@
+NIVEL: A2.2 | Planes y consejos
+
+LECCIÓN: Plans | Going to | Travel
+V: trip = viaje
+V: ticket = tiquete
+V: suitcase = maleta
+V: next month = el próximo mes
+V: stay = quedarse
+V: tomorrow = mañana
+S: I am going to visit Cartagena next month. = Voy a visitar Cartagena el próximo mes.
+S: We are going to stay in a hotel. = Nos vamos a quedar en un hotel.
+S: She is going to buy the tickets. = Ella va a comprar los tiquetes.
+S: Are you going to travel by plane? = ¿Vas a viajar en avión?
+S: They aren't going to come tomorrow. = Ellos no van a venir mañana.
+S: What are you going to do this weekend? = ¿Qué vas a hacer este fin de semana?
+S: He is going to pack his suitcase tonight. = Él va a empacar su maleta esta noche.
+S: Look at those clouds! It is going to rain. = ¡Mira esas nubes! Va a llover.
+G: My parents {*are going to|is going to|going to :: Sujeto plural: "are going to".} paint the house.
+G: I'm going to {*study|studying|studies :: Después de "going to" va el verbo base.} medicine.
+G: {*Is|Are|Does :: Pregunta con "she": "Is she going to...?"} she going to call you?
+
+LECCIÓN: The best | Superlatives | Shopping
+V: store = tienda
+V: price = precio
+V: expensive = caro
+V: cheap = barato
+V: size = talla
+V: cash = efectivo
+S: This is the cheapest shirt in the store. = Esta es la camisa más barata de la tienda.
+S: That is the most expensive phone. = Ese es el celular más caro.
+S: How much is this jacket? = ¿Cuánto cuesta esta chaqueta?
+S: Do you have this in a bigger size? = ¿Tiene esto en una talla más grande?
+S: Can I pay in cash? = ¿Puedo pagar en efectivo?
+S: It is the best store in town. = Es la mejor tienda del pueblo.
+S: December is the busiest month for shops. = Diciembre es el mes más ocupado para las tiendas.
+S: I am looking for a present for my mother. = Estoy buscando un regalo para mi mamá.
+G: Sunday is the {*worst|baddest|most bad :: "Bad" es irregular: "the worst".} day to go shopping.
+G: She is the {*most intelligent|intelligentest|more intelligent :: Adjetivo largo: "the most" + adjetivo.} girl in the class.
+G: This is the {*biggest|bigest|most big :: "Big" duplica la g: "the biggest".} mall in the city.
+
+LECCIÓN: You should rest | Should | Health and feelings
+V: headache = dolor de cabeza
+V: fever = fiebre
+V: tired = cansado
+V: worried = preocupado
+V: medicine = medicina
+V: rest = descansar
+V: sad = triste
+V: angry = enojado
+S: You should drink more water. = Deberías tomar más agua.
+S: I have a headache. = Tengo dolor de cabeza.
+S: She has a fever, so she should stay at home. = Ella tiene fiebre, así que debería quedarse en casa.
+S: You shouldn't eat so much sugar. = No deberías comer tanta azúcar.
+S: I feel tired today. = Me siento cansado hoy.
+S: Why are you worried? = ¿Por qué estás preocupado?
+S: Should I take this medicine? = ¿Debería tomar esta medicina?
+S: He is angry because he lost his phone. = Él está enojado porque perdió su celular.
+G: You {*should go|should to go|should going :: Después de "should" va el verbo base, sin "to".} to the doctor.
+G: You look tired. You {*should|shouldn't|can't :: El consejo lógico para alguien cansado es descansar: "should".} rest.
+G: Students {*shouldn't|don't should|shouldn't to :: Negativo: "shouldn't" + verbo base.} use phones during exams.
+
+LECCIÓN: How much? How many? | Countable and uncountable | Food and shopping
+V: sugar = azúcar
+V: milk = leche
+V: apples = manzanas
+V: a lot of = mucho / muchos
+V: a little = un poco
+V: a few = unos pocos
+S: How much milk do we need? = ¿Cuánta leche necesitamos?
+S: How many apples do you want? = ¿Cuántas manzanas quieres?
+S: There is a little sugar in the jar. = Hay un poco de azúcar en el frasco.
+S: I have a few friends in Medellín. = Tengo unos pocos amigos en Medellín.
+S: We don't have much time. = No tenemos mucho tiempo.
+S: There are a lot of people in the market. = Hay mucha gente en el mercado.
+S: Can I have some water, please? = ¿Me da un poco de agua, por favor?
+S: She doesn't eat much bread. = Ella no come mucho pan.
+G: How {*much|many|lot :: "Money" es incontable: "how much".} money do you have?
+G: How {*many|much|lot :: "Students" es contable: "how many".} students are in your class?
+G: There are only a {*few|little|much :: Con contables en plural: "a few".} eggs in the fridge.

@@ -1,0 +1,80 @@
+NIVEL: A2.1 | Mi ciudad y mi pasado
+
+LECCIÓN: Right now | Present continuous | Hobbies
+V: read = leer
+V: paint = pintar
+V: listen = escuchar
+V: right now = ahora mismo
+V: guitar = guitarra
+V: draw = dibujar
+S: I am reading a book right now. = Estoy leyendo un libro ahora mismo.
+S: She is listening to music. = Ella está escuchando música.
+S: They are playing the guitar. = Ellos están tocando la guitarra.
+S: What are you doing? = ¿Qué estás haciendo?
+S: He isn't sleeping, he is studying. = Él no está durmiendo, está estudiando.
+S: We are painting a picture. = Estamos pintando un cuadro.
+S: Is it raining now? = ¿Está lloviendo ahora?
+S: My friends are waiting for me. = Mis amigos me están esperando.
+G: Look! The children {*are running|run|is running :: Acción que pasa ahora, sujeto plural: "are" + -ing.} in the park.
+G: She is {*swimming|swiming|swim :: "Swim" duplica la m: "swimming".} in the pool.
+G: I {*am not|not am|isn't :: Negativo con "I": "am not".} watching TV.
+
+LECCIÓN: Yesterday | Past simple | Free time
+V: yesterday = ayer
+V: last week = la semana pasada
+V: went = fue / fui (pasado de go)
+V: saw = vio / vi (pasado de see)
+V: ate = comió / comí (pasado de eat)
+V: visited = visitó / visité
+S: I visited my grandmother yesterday. = Visité a mi abuela ayer.
+S: We went to the beach last week. = Fuimos a la playa la semana pasada.
+S: She saw a movie on Saturday. = Ella vio una película el sábado.
+S: They ate pizza for dinner. = Ellos comieron pizza en la cena.
+S: Did you finish your homework? = ¿Terminaste tu tarea?
+S: I didn't go to school on Monday. = No fui al colegio el lunes.
+S: He played football with his friends. = Él jugó fútbol con sus amigos.
+S: It was a great day. = Fue un gran día.
+G: Last night I {*watched|watch|watches :: "Last night" pide pasado: "watched".} a series.
+G: We {*didn't|don't|weren't :: Negativo en pasado: "didn't" + verbo base.} see the teacher.
+G: {*Did|Do|Was :: Pregunta en pasado: "Did" + verbo base.} she call you?
+G: They {*were|was|did :: Pasado de "be" con "they": "were".} very tired.
+
+LECCIÓN: In town | Some / Any + directions | Town and transport
+V: bank = banco
+V: hospital = hospital
+V: bus stop = parada de bus
+V: turn left = gira a la izquierda
+V: turn right = gira a la derecha
+V: go straight = sigue derecho
+V: corner = esquina
+V: square = plaza
+S: Excuse me, where is the bank? = Disculpe, ¿dónde queda el banco?
+S: Go straight and turn left. = Siga derecho y gire a la izquierda.
+S: The hospital is on the corner. = El hospital está en la esquina.
+S: Is there a bus stop near here? = ¿Hay una parada de bus cerca de aquí?
+S: There are some shops in the square. = Hay algunas tiendas en la plaza.
+S: There aren't any cinemas in my town. = No hay ningún cine en mi pueblo.
+S: I go to school by bike. = Voy al colegio en bicicleta.
+S: Take the second street on the right. = Tome la segunda calle a la derecha.
+G: Do you have {*any|some|a :: En preguntas se usa "any".} brothers?
+G: I want {*some|any|a :: En afirmativas se usa "some".} water, please.
+G: There aren't {*any|some|no :: En negativas se usa "any".} buses after ten.
+
+LECCIÓN: Bigger and better | Comparatives | Jobs
+V: doctor = médico
+V: farmer = granjero
+V: engineer = ingeniero
+V: police officer = policía
+V: cheaper = más barato
+V: more interesting = más interesante
+S: My city is bigger than your town. = Mi ciudad es más grande que tu pueblo.
+S: A bus is cheaper than a taxi. = Un bus es más barato que un taxi.
+S: This job is more interesting than that one. = Este trabajo es más interesante que ese.
+S: My sister is taller than me. = Mi hermana es más alta que yo.
+S: A doctor works more hours than a teacher. = Un médico trabaja más horas que un profesor.
+S: Is Bogotá colder than Cali? = ¿Bogotá es más fría que Cali?
+S: My uncle is a farmer. = Mi tío es granjero.
+S: She wants to be an engineer. = Ella quiere ser ingeniera.
+G: Today is {*hotter|more hot|hoter :: Adjetivo corto que termina en vocal + consonante: duplica la consonante: "hotter".} than yesterday.
+G: English is {*easier|more easy|easyer :: Adjetivo en -y: cambia a -ier: "easier".} than French for me.
+G: This book is {*better|gooder|more good :: "Good" es irregular: "better".} than the movie.

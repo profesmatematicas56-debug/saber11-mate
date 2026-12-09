@@ -9,7 +9,7 @@ const LET = 'ABCDEFGH';
 const CLAVE_LS = 'saber11_ingles_v1';
 const NIVELES = ['A1', 'A2', 'B1'];
 
-let BANCO = null, PORID = {}, BLOQUE = {};
+let BANCO = null, RUTA = null, PORID = {}, BLOQUE = {};
 const $ = (s, r = document) => r.querySelector(s);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const pct = (b, t) => t ? Math.round(100 * b / t) : 0;
@@ -18,7 +18,7 @@ const parte = n => BANCO.partes[String(n)];
 
 /* ---------------------------------------------------------------- estado local */
 function estadoBase() {
-  return { perfil: null, resp: {}, dias: [], historial: [], cola: [], sesion: null,
+  return { perfil: null, resp: {}, dias: [], historial: [], cola: [], sesion: null, leccion: null, ruta: { lec: {}, quiz: {}, xp: {} },
            disp: Math.random().toString(36).slice(2, 10) };
 }
 const E = (() => { try { return Object.assign(estadoBase(), JSON.parse(localStorage.getItem(CLAVE_LS)) || {}); } catch { return estadoBase(); } })();
@@ -161,13 +161,15 @@ function pintar() {
   let v = (location.hash || '#inicio').slice(1);
   if (!E.perfil) v = 'perfil';
   if ((v === 'sesion' || v === 'resultado') && !E.sesion) v = 'inicio';
+  if (v === 'leccion' && !E.leccion) v = 'ruta';
+  if (window.antesDePintar) antesDePintar(v);
   if (!VISTAS[v]) v = 'inicio';
   $('#atras').hidden = v === 'inicio' || (v === 'perfil' && !E.perfil);
   $('#pie')?.remove();
   VISTAS[v]();
   if (v !== 'sesion') scrollTo(0, 0);
 }
-$('#atras').onclick = () => ir('inicio');
+$('#atras').onclick = () => ir(location.hash === '#leccion' ? 'ruta' : 'inicio');
 function titulo(t) { $('#titulo').textContent = t; document.title = t === 'Saber 11 · Inglés' ? t : `${t} · Saber 11 Inglés`; }
 function vista(html) { $('#vista').innerHTML = html; }
 function pie(html) { const d = document.createElement('div'); d.id = 'pie'; d.className = 'pie'; d.innerHTML = `<div class="dentro">${html}</div>`; document.body.appendChild(d); return d; }
@@ -220,6 +222,7 @@ VISTAS.inicio = () => {
   </div>
   ${pend ? `<button class="opcion-menu grande" id="seguir"><span class="em">▶</span><div><b>Continuar: ${esc(S.titulo)}</b><br><span>Vas en la ${S.resp.filter(x => x !== null).length} de ${S.ids.length}</span></div></button>` : ''}
   <div class="menu" style="margin-top:10px">
+    ${RUTA ? `<button class="opcion-menu grande ruta-btn" data-ir="ruta"><span class="em">🗺️</span><div><b>Ruta de inglés A1 → B1</b><br><span>${resumenRuta()}</span></div></button>` : ''}
     <button class="opcion-menu grande" id="rapida"><span class="em">⚡</span><div><b>Práctica rápida</b><br><span>11 preguntas cortas (partes 1 a 3), con explicación al responder</span></div></button>
     <button class="opcion-menu" data-ir="simulacro"><span class="em">📝</span><b>Simulacro</b><span>Las 7 partes, unas 55 preguntas</span></button>
     <button class="opcion-menu" data-ir="partes"><span class="em">🎯</span><b>Por parte</b><span>Vocabulario, avisos, lectura…</span></button>
@@ -400,6 +403,9 @@ VISTAS.acerca = () => {
   <div class="tarjeta"><h3 style="margin-top:0">La prueba de Inglés del Saber 11</h3>
     <p>Tiene 7 partes y evalúa lectura, gramática y vocabulario. No evalúa escucha, habla ni escritura. Los niveles que reporta el ICFES llegan hasta B1.</p>
     <ul class="lista">${Object.entries(BANCO.partes).map(([n, p]) => `<li><div class="crece"><b>${esc(p.nombre)}</b><br><small>${esc(p.evalua)} · ${Math.round(100 * BANCO.pesos[n])} % del examen</small></div></li>`).join('')}</ul></div>
+  <div class="tarjeta"><h3 style="margin-top:0">La ruta de inglés</h3>
+    <p>Lecciones cortas de A1.1 a B1.2, organizadas por los subniveles del Marco Común Europeo (MCER). Cada lección mezcla emparejar palabras, ordenar oraciones, traducir, escuchar y escribir lo que oyes. Lo que fallas vuelve a salir al final. La prueba de cada subnivel se aprueba con 80 % y abre el siguiente.</p>
+    <p class="nota">La voz es la del celular: no gasta datos ni envía nada. Si tu celular no tiene voz en inglés, los ejercicios de escuchar se cambian por lectura.</p></div>
   <div class="tarjeta"><h3 style="margin-top:0">De dónde salen las preguntas</h3>
     <p>${esc(BANCO.fuente)} Hay ${BANCO.preguntas.length} preguntas. Un programa revisa cada una antes de publicarla (opciones repetidas, una sola respuesta marcada, que las citas de las explicaciones estén en el texto, entre otras cosas) y el docente las revisa a mano.</p>
     <p class="nota">Banco ${esc(BANCO.version)}.</p></div>
@@ -434,7 +440,10 @@ function registrarSW() {
 /* ---------------------------------------------------------------- arranque */
 async function iniciar() {
   $('#estado-red').hidden = navigator.onLine;
-  try { BANCO = await fetch('banco/banco.json').then(r => r.json()); }
+  try {
+    BANCO = await fetch('banco/banco.json').then(r => r.json());
+    RUTA = await fetch('banco/ruta.json').then(r => r.json()).catch(() => null);
+  }
   catch (e) {
     vista('<div class="tarjeta"><b>No se pudieron cargar las preguntas.</b><p>Ábrela una vez con internet para guardarlas en el celular.</p></div>');
     return;
