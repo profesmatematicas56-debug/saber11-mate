@@ -1,0 +1,77 @@
+NIVEL: B1.1 | Experiencias y opiniones
+
+LECCIÓN: Have you ever...? | Present perfect | Experiences and media
+V: ever = alguna vez
+V: already = ya
+V: yet = todavía / ya (en preguntas)
+V: news = noticias
+V: newspaper = periódico
+V: website = página web
+S: Have you ever been to the sea? = ¿Alguna vez has ido al mar?
+S: I have never seen snow. = Nunca he visto nieve.
+S: She has already finished the project. = Ella ya terminó el proyecto.
+S: Have you read the news today? = ¿Has leído las noticias hoy?
+S: We haven't decided yet. = Todavía no hemos decidido.
+S: He has lived here for ten years. = Él ha vivido aquí durante diez años.
+S: They have just arrived. = Ellos acaban de llegar.
+S: I have used this website since 2024. = He usado esta página web desde 2024.
+G: I {*have lived|lived|have live :: Algo que empezó en el pasado y sigue: presente perfecto "have lived".} in Neiva since I was a child.
+G: She has {*written|wrote|writed :: Participio de "write": "written".} three books.
+G: Have you finished your homework {*yet|already|ever :: En preguntas y negativas al final: "yet".}?
+
+LECCIÓN: If it rains... | First conditional | Environment
+V: pollution = contaminación
+V: recycle = reciclar
+V: waste = desperdiciar / basura
+V: plastic = plástico
+V: climate = clima
+V: save = ahorrar / salvar
+S: If it rains, we will stay at home. = Si llueve, nos quedaremos en casa.
+S: If we recycle, there will be less waste. = Si reciclamos, habrá menos basura.
+S: If you don't study, you won't pass the exam. = Si no estudias, no pasarás el examen.
+S: The river will be cleaner if factories stop polluting. = El río estará más limpio si las fábricas dejan de contaminar.
+S: What will happen if we use less plastic? = ¿Qué pasará si usamos menos plástico?
+S: If I save money, I will buy a bike. = Si ahorro dinero, compraré una bicicleta.
+S: Pollution is a big problem in big cities. = La contaminación es un gran problema en las ciudades grandes.
+S: We should not waste water. = No deberíamos desperdiciar agua.
+G: If you heat ice, it {*will melt|melted|would melt :: Primer condicional: If + presente, will + verbo.}.
+G: If she {*calls|will call|called :: En la parte con "if" va el presente, no "will".} me, I will tell you.
+G: We {*won't|don't|didn't :: Resultado futuro negativo: "won't" + verbo.} go out if it is very cold.
+
+LECCIÓN: The person who... | Relative clauses | Education
+V: subject = materia
+V: grade = nota / grado
+V: university = universidad
+V: scholarship = beca
+V: degree = título universitario
+V: exam = examen
+S: The teacher who helped me is very kind. = El profesor que me ayudó es muy amable.
+S: This is the book that I told you about. = Este es el libro del que te hablé.
+S: The school where I study is old. = El colegio donde estudio es viejo.
+S: She got a scholarship to study engineering. = Ella consiguió una beca para estudiar ingeniería.
+S: Maths is the subject that I like most. = Matemáticas es la materia que más me gusta.
+S: The students who passed the exam are happy. = Los estudiantes que aprobaron el examen están felices.
+S: He wants a degree from a public university. = Él quiere un título de una universidad pública.
+S: Do you know the boy who won the prize? = ¿Conoces al muchacho que ganó el premio?
+G: The girl {*who|which|where :: Para personas: "who".} sits next to me is from Ibagué.
+G: This is the town {*where|who|which :: Para lugares: "where".} my father was born.
+G: I lost the pen {*that|who|where :: Para cosas: "that" o "which".} you gave me.
+
+LECCIÓN: In my opinion | Opinions and connectors | Media and education
+V: I think = creo que
+V: I agree = estoy de acuerdo
+V: I disagree = no estoy de acuerdo
+V: however = sin embargo
+V: because = porque
+V: although = aunque
+S: In my opinion, homework is useful. = En mi opinión, las tareas son útiles.
+S: I think social media can be dangerous. = Creo que las redes sociales pueden ser peligrosas.
+S: I agree with you, but it depends on the person. = Estoy de acuerdo contigo, pero depende de la persona.
+S: I disagree because online classes are boring for me. = No estoy de acuerdo porque las clases virtuales me aburren.
+S: Although it is expensive, university is a good investment. = Aunque es costosa, la universidad es una buena inversión.
+S: Phones are useful; however, they distract students. = Los celulares son útiles; sin embargo, distraen a los estudiantes.
+S: What do you think about school uniforms? = ¿Qué opinas de los uniformes escolares?
+S: For me, reading is more important than watching videos. = Para mí, leer es más importante que ver videos.
+G: I like the beach; {*however|because|so that :: Contraste entre dos ideas: "however".}, I don't like the sun.
+G: {*Although|However|Because of :: "Although" + oración: aunque.} he was tired, he finished the race.
+G: I stayed home {*because|although|however :: Causa: "because".} I was sick.

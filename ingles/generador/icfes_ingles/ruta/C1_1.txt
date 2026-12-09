@@ -1,0 +1,77 @@
+NIVEL: C1.1 | Argumentar con precisión
+
+LECCIÓN: If I had studied, I would be... | Mixed conditionals | Education and careers
+V: career = carrera profesional
+V: fluent = fluido
+V: abroad = en el exterior
+V: opportunity = oportunidad
+V: background = formación / antecedentes
+V: skill = habilidad
+S: If I had learned English as a child, I would be fluent now. = Si hubiera aprendido inglés de niño, ahora hablaría con fluidez.
+S: If she weren't so shy, she would have spoken at the meeting. = Si no fuera tan tímida, habría hablado en la reunión.
+S: I would be living abroad if I had accepted that offer. = Estaría viviendo en el exterior si hubiera aceptado esa oferta.
+S: If he had saved money, he wouldn't be in debt now. = Si hubiera ahorrado dinero, ahora no estaría endeudado.
+S: If I were more organized, I wouldn't have missed the deadline. = Si fuera más organizado, no habría incumplido el plazo.
+S: Her background in science opened many opportunities. = Su formación en ciencias le abrió muchas oportunidades.
+S: Soft skills are as important as technical knowledge. = Las habilidades blandas son tan importantes como el conocimiento técnico.
+S: Had I known, I would have acted differently. = De haberlo sabido, habría actuado distinto.
+G: If I had gone to bed earlier, I {*wouldn't be|wouldn't have been|won't be :: Pasado → consecuencia en el presente ("now"): would + verbo base.} so tired now.
+G: If he {*were|had been|is :: Condición presente (rasgo permanente) con resultado pasado: If + pasado simple.} more patient, he would have finished the puzzle.
+G: We {*would be|would have been|will be :: "Now" indica resultado presente de una condición pasada.} rich now if we had bought that land.
+
+LECCIÓN: You needn't have... | Advanced modality | Work and responsibility
+V: needn't = no hace falta
+V: be supposed to = se supone que
+V: be bound to = es seguro que
+V: obligation = obligación
+V: permission = permiso
+V: requirement = requisito
+S: You needn't have brought food; we had plenty. = No hacía falta que trajeras comida; teníamos de sobra.
+S: We were supposed to submit the report yesterday. = Se suponía que entregábamos el informe ayer.
+S: Prices are bound to rise after the new tax. = Es seguro que los precios suban con el nuevo impuesto.
+S: Applicants must have at least two years of experience. = Los aspirantes deben tener al menos dos años de experiencia.
+S: You might want to check the contract again. = Quizá quieras revisar el contrato otra vez.
+S: She ought to have told us about the problem. = Ella debió habernos contado del problema.
+S: Students are not allowed to leave before noon. = A los estudiantes no se les permite salir antes del mediodía.
+S: There is no obligation to answer every question. = No hay obligación de responder todas las preguntas.
+G: You {*needn't have bought|mustn't have bought|didn't need buy :: Algo que se hizo pero no era necesario: needn't have + participio.} a gift; it wasn't my birthday.
+G: The train {*was supposed to|supposed to|was supposing to :: "Se suponía que": be supposed to.} arrive at nine, but it was late.
+G: With so many clouds, it {*is bound to|bounds to|is bound :: "Es seguro que": be bound to + verbo.} rain.
+
+LECCIÓN: It would seem that... | Hedging | Academic writing
+V: suggest = sugerir / indicar
+V: tend to = tender a
+V: apparently = al parecer
+V: approximately = aproximadamente
+V: findings = hallazgos
+V: to some extent = hasta cierto punto
+S: The findings suggest that sleep affects memory. = Los hallazgos sugieren que el sueño afecta la memoria.
+S: It would seem that the policy has failed. = Al parecer la política ha fracasado.
+S: Teenagers tend to spend more time online than adults. = Los adolescentes tienden a pasar más tiempo en línea que los adultos.
+S: To some extent, technology has improved education. = Hasta cierto punto, la tecnología ha mejorado la educación.
+S: Approximately half of the students passed the test. = Aproximadamente la mitad de los estudiantes aprobó la prueba.
+S: This may partly explain the increase in prices. = Esto puede explicar en parte el aumento de precios.
+S: There is some evidence that the treatment works. = Hay cierta evidencia de que el tratamiento funciona.
+S: Apparently, the results were not published. = Al parecer, los resultados no se publicaron.
+G: The data {*appear to show|appearing to show|appear showing :: Matización académica: appear to + verbo.} a clear trend.
+G: It {*could be argued|could argue|could be arguing :: Fórmula impersonal: It could be argued that...} that the study was too small.
+G: Young people {*tend to|tend|tending to :: "Tender a": tend to + verbo.} use social media more.
+
+LECCIÓN: Strike a balance | Collocations and idioms | Everyday advanced English
+V: make a decision = tomar una decisión
+V: take into account = tener en cuenta
+V: raise awareness = crear conciencia
+V: a piece of cake = pan comido
+V: break the ice = romper el hielo
+V: under the weather = indispuesto
+S: We need to strike a balance between work and rest. = Tenemos que encontrar un equilibrio entre el trabajo y el descanso.
+S: The campaign aims to raise awareness about recycling. = La campaña busca crear conciencia sobre el reciclaje.
+S: You should take into account the cost of living. = Deberías tener en cuenta el costo de vida.
+S: The exam was a piece of cake. = El examen fue pan comido.
+S: He told a joke to break the ice. = Él contó un chiste para romper el hielo.
+S: I'm feeling a bit under the weather today. = Hoy me siento un poco indispuesto.
+S: It's time to make a decision. = Es hora de tomar una decisión.
+S: She paid close attention to every detail. = Ella prestó mucha atención a cada detalle.
+G: The government must {*take|make|do :: Colocación fija: take measures (tomar medidas).} measures against pollution.
+G: Can you {*do|make|take :: Colocación fija: do me a favor.} me a favor?
+G: After the argument, they finally {*made|did|took :: Colocación fija: make peace (hacer las paces).} peace.

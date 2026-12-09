@@ -1,4 +1,4 @@
-# App "Saber 11 · Inglés" (PWA) · Etapa 1
+# App "Saber 11 · Inglés" (PWA)
 
 App web instalable para que los estudiantes de grado 11 practiquen la prueba de Inglés del Saber 11 en el celular. Funciona en Android y iPhone, sin internet después de abrirla una vez.
 
@@ -48,8 +48,16 @@ Esta app vive en la carpeta `ingles/` del repositorio de la app de matemáticas 
 - El nivel estimado y el porcentaje no equivalen al resultado del ICFES.
 - El progreso vive en el navegador del celular.
 
+## Ruta MCER tipo Duolingo (etapa 2, A1.1 a C1.2)
+
+- 10 subniveles (A1.1 a C1.2; el ICFES mide hasta B1), 40 lecciones, 323 oraciones, en `generador/icfes_ingles/ruta/*.txt` (formato al inicio de `A1_1.txt`).
+- Cada lección arma 12 ejercicios al azar: emparejar palabras, ordenar palabras (español → inglés), ¿qué significa?, escuchar y elegir, dictado y gramática. Lo fallado vuelve al final.
+- XP, meta diaria de 30 XP y racha. Las lecciones se abren en orden; la prueba de cada subnivel (15 ejercicios, 80 %) abre el siguiente y sirve para saltarse un nivel.
+- La voz es la del celular (speechSynthesis): gratis y sin enviar nada. Si no hay voz en inglés, escuchar y dictado se cambian por lectura.
+- El dictado acepta contracciones (I'm = I am) y avisa si hay un error pequeño de ortografía.
+- `python -m icfes_ingles.ruta` audita la ruta (mínimos por lección, traducciones o vocabulario repetidos que vuelvan ambiguo un ejercicio, oraciones muy largas, ortografía).
+
 ## Próximas etapas
 
-2. Ruta MCER tipo Duolingo (A1.1 a B1.2) con escucha usando la voz del celular.
 3. Speaking con el reconocimiento de voz del navegador y writing con reglas y LanguageTool; ejercicios para practicar en el chatbot propio del estudiante.
 4. Exámenes orales y escritos con reporte al docente.

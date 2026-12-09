@@ -1,0 +1,90 @@
+NIVEL: A1.2 | Mi día a día
+
+LECCIÓN: Every day | Present simple | Daily routines
+V: wake up = despertarse
+V: get up = levantarse
+V: breakfast = desayuno
+V: lunch = almuerzo
+V: always = siempre
+V: never = nunca
+V: early = temprano
+V: homework = tarea
+S: I wake up at six o'clock. = Me despierto a las seis.
+S: She takes a shower every morning. = Ella se ducha todas las mañanas.
+S: We have breakfast at home. = Desayunamos en casa.
+S: He goes to school by bus. = Él va al colegio en bus.
+S: They do their homework after lunch. = Ellos hacen su tarea después del almuerzo.
+S: My father works in a bank. = Mi papá trabaja en un banco.
+S: I never drink coffee. = Nunca tomo café.
+S: Does she live near here? = ¿Ella vive cerca de aquí?
+S: I don't watch TV at night. = No veo televisión en la noche.
+G: My sister {*studies|study|studys :: Tercera persona: "study" cambia la -y por -ies.} English on Mondays.
+G: We {*don't|doesn't|aren't :: Negativo del presente simple con "we": "don't".} play football on Sundays.
+G: {*Does|Do|Is :: Pregunta en presente simple con "he": "Does".} he like music?
+G: Paula {*watches|watch|watchs :: Verbos terminados en -ch agregan -es: "watches".} videos every day.
+
+LECCIÓN: What do you like? | Likes and dislikes | Food
+V: rice = arroz
+V: chicken = pollo
+V: bread = pan
+V: juice = jugo
+V: fruit = fruta
+V: cheese = queso
+V: eggs = huevos
+V: soup = sopa
+S: I like chicken and rice. = Me gusta el pollo con arroz.
+S: She doesn't like cheese. = A ella no le gusta el queso.
+S: Do you like fruit? = ¿Te gusta la fruta?
+S: My brother loves mango juice. = Mi hermano ama el jugo de mango.
+S: I hate cold soup. = Odio la sopa fría.
+S: We eat eggs for breakfast. = Comemos huevos en el desayuno.
+S: What is your favorite food? = ¿Cuál es tu comida favorita?
+S: They like bread with butter. = A ellos les gusta el pan con mantequilla.
+G: I like {*playing|play|plays :: Después de "like" se usa el verbo con -ing (o "to" + verbo).} video games.
+G: My mom {*doesn't|don't|isn't :: "My mom" = ella: "doesn't" + verbo base.} like fish.
+G: {*Do|Does|Are :: Pregunta con "you": "Do".} you like pizza?
+
+LECCIÓN: My house | There is / There are + prepositions | House
+V: kitchen = cocina
+V: bedroom = habitación
+V: bathroom = baño
+V: living room = sala
+V: bed = cama
+V: table = mesa
+V: window = ventana
+V: under = debajo de
+V: next to = al lado de
+V: between = entre
+S: There is a big kitchen in my house. = Hay una cocina grande en mi casa.
+S: There are two bedrooms. = Hay dos habitaciones.
+S: The cat is under the bed. = El gato está debajo de la cama.
+S: The bathroom is next to my bedroom. = El baño está al lado de mi habitación.
+S: There isn't a garden. = No hay jardín.
+S: Is there a TV in the living room? = ¿Hay un televisor en la sala?
+S: My shoes are between the bed and the window. = Mis zapatos están entre la cama y la ventana.
+S: The keys are on the table. = Las llaves están sobre la mesa.
+G: There {*are|is|be :: "Four chairs" es plural: "there are".} four chairs in the kitchen.
+G: There {*is|are|has :: "A sofa" es singular: "there is".} a sofa in the living room.
+G: The pictures are {*on|in|at :: Sobre una superficie (la pared): "on the wall".} the wall.
+G: {*Are|Is|Do :: Pregunta en plural: "Are there...?"} there any windows in your room?
+
+LECCIÓN: I can swim | Can / Can't | Clothes and abilities
+V: swim = nadar
+V: dance = bailar
+V: cook = cocinar
+V: shirt = camisa
+V: shoes = zapatos
+V: jacket = chaqueta
+V: skirt = falda
+V: wear = usar (ropa)
+S: I can swim very well. = Puedo nadar muy bien.
+S: She can't cook. = Ella no sabe cocinar.
+S: Can you dance salsa? = ¿Sabes bailar salsa?
+S: He is wearing a blue shirt. = Él lleva puesta una camisa azul.
+S: My shoes are black. = Mis zapatos son negros.
+S: Can I open the window? = ¿Puedo abrir la ventana?
+S: I wear a jacket when it is cold. = Uso chaqueta cuando hace frío.
+S: We can't use phones in class. = No podemos usar celulares en clase.
+G: My brother can {*ride|rides|riding :: Después de "can" va el verbo base.} a bike.
+G: {*Can|Does|Is :: Para preguntar por habilidad: "Can you...?"} you speak English?
+G: Fish {*can't|don't can|not can :: Negativo de "can": "can't" (cannot).} walk.

@@ -1,0 +1,77 @@
+NIVEL: B1.2 | Historias y debates
+
+LECCIÓN: While I was... | Past continuous | Crime and stories
+V: thief = ladrón
+V: steal = robar
+V: police = policía
+V: witness = testigo
+V: while = mientras
+V: suddenly = de repente
+S: I was walking home when it started to rain. = Iba caminando a casa cuando empezó a llover.
+S: While we were having dinner, the lights went out. = Mientras cenábamos, se fue la luz.
+S: A thief stole my bag while I was sleeping on the bus. = Un ladrón me robó el bolso mientras dormía en el bus.
+S: What were you doing at eight o'clock? = ¿Qué estabas haciendo a las ocho?
+S: The police were looking for a witness. = La policía estaba buscando un testigo.
+S: Suddenly, someone knocked on the door. = De repente, alguien tocó la puerta.
+S: She wasn't listening to the teacher. = Ella no estaba escuchando a la profesora.
+S: They were playing football when the accident happened. = Estaban jugando fútbol cuando ocurrió el accidente.
+G: I {*was reading|read|am reading :: Acción en progreso en el pasado, interrumpida: "was reading".} when you called me.
+G: While they {*were|was|did :: "They" en pasado continuo: "were" + -ing.} driving, they saw a deer.
+G: The phone rang while I {*was taking|took|take :: Acción larga en progreso (pasado continuo) interrumpida por una corta.} a shower.
+
+LECCIÓN: It was made in... | Passive voice | Global issues
+V: built = construido
+V: made = hecho
+V: produced = producido
+V: grown = cultivado
+V: spoken = hablado
+V: invented = inventado
+S: Coffee is grown in many regions of Colombia. = El café se cultiva en muchas regiones de Colombia.
+S: English is spoken in many countries. = El inglés se habla en muchos países.
+S: This bridge was built in 1950. = Este puente fue construido en 1950.
+S: Millions of plastic bottles are thrown away every day. = Millones de botellas de plástico se botan cada día.
+S: The telephone was invented in the nineteenth century. = El teléfono fue inventado en el siglo diecinueve.
+S: These shoes are made in Bucaramanga. = Estos zapatos se fabrican en Bucaramanga.
+S: The results were published yesterday. = Los resultados se publicaron ayer.
+S: A lot of food is wasted around the world. = Mucha comida se desperdicia en el mundo.
+G: The museum {*was opened|opened by|is open by :: Pasiva en pasado: "was" + participio.} by the president in 2010.
+G: Spanish {*is spoken|speaks|is speaking :: Pasiva en presente: "is" + participio.} in twenty countries.
+G: The windows {*were cleaned|was cleaned|cleaned were :: Sujeto plural en pasiva pasada: "were" + participio.} yesterday.
+
+LECCIÓN: She said that... | Reported speech | Relationships
+V: said = dijo
+V: told = le dijo (a alguien)
+V: asked = preguntó
+V: boyfriend = novio
+V: argue = discutir
+V: trust = confiar
+S: She said that she was tired. = Ella dijo que estaba cansada.
+S: He told me that he loved his girlfriend. = Él me dijo que quería a su novia.
+S: My friend said that she would call me. = Mi amiga dijo que me llamaría.
+S: They asked me where I lived. = Me preguntaron dónde vivía.
+S: He said that they never argue. = Él dijo que ellos nunca discuten.
+S: My mother told me to trust my friends. = Mi mamá me dijo que confiara en mis amigos.
+S: She asked if I wanted to go to the party. = Ella preguntó si yo quería ir a la fiesta.
+S: The teacher said that the exam was easy. = El profesor dijo que el examen era fácil.
+G: "I am hungry." → He said that he {*was|is|were :: En estilo indirecto el presente pasa a pasado: "was".} hungry.
+G: She {*told|said|asked :: "Tell" lleva a quién: "told me".} me that she was busy.
+G: "I will help you." → He said that he {*would|will|wills :: "Will" pasa a "would".} help me.
+
+LECCIÓN: If I had... | Second conditional | Global issues and dreams
+V: if I were = si yo fuera
+V: would = (condicional) -ría
+V: poverty = pobreza
+V: government = gobierno
+V: change = cambiar
+V: world = mundo
+S: If I had more money, I would travel around the world. = Si tuviera más dinero, viajaría por el mundo.
+S: If I were the president, I would build more schools. = Si yo fuera el presidente, construiría más colegios.
+S: What would you do if you won the lottery? = ¿Qué harías si te ganaras la lotería?
+S: If people recycled more, there would be less pollution. = Si la gente reciclara más, habría menos contaminación.
+S: She would help if she had time. = Ella ayudaría si tuviera tiempo.
+S: If I could change one thing, I would end poverty. = Si pudiera cambiar una cosa, acabaría con la pobreza.
+S: I wouldn't do that if I were you. = Yo no haría eso si fuera tú.
+S: The government would get more money if everyone paid taxes. = El gobierno recibiría más dinero si todos pagaran impuestos.
+G: If I {*had|have|would have :: Segundo condicional: If + pasado simple.} a car, I would drive to the coast.
+G: If she studied more, she {*would pass|will pass|passed :: Resultado: "would" + verbo base.} the test.
+G: If I {*were|am|be :: En el segundo condicional se usa "were" con todos los sujetos.} you, I would apologize.

@@ -2,7 +2,7 @@
 const VERSION = '__VERSION__';
 const CACHE_APP = 'saber11ing-app-' + VERSION;
 const APP = ['./', 'index.html', 'estilos.css', 'app.js', 'config.js', 'manifest.webmanifest',
-  'icons/icono-192.png', 'icons/icono-512.png', 'banco/banco.json'];
+  'icons/icono-192.png', 'icons/icono-512.png', 'banco/banco.json', 'banco/ruta.json', 'ruta.js'];
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE_APP).then(c => c.addAll(APP.map(u => new Request(u, { cache: 'reload' })))));
