@@ -28,6 +28,11 @@ jobs:
         working-directory: generador
       - name: Armar la app con preguntas nuevas de esta semana
         run: python construir_app.py --generador generador --oficial banco_oficial --salida _site --semilla "$(date +%G%V)"
+      - name: Auditoría del banco de inglés
+        run: pip install pyspellchecker && python -m icfes_ingles.auditoria
+        working-directory: ingles/generador
+      - name: Armar la app de inglés (queda en /ingles/)
+        run: python ingles/construir_app.py --salida _site/ingles
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
