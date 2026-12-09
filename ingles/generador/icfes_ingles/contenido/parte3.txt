@@ -1,0 +1,40 @@
+# PARTE 3 · Completar conversaciones cortas (3 opciones)
+# Formato: frase | *respuesta correcta | opción | opción :: explicación en español
+# [A2] al inicio marca nivel A2; sin marca es A1.
+
+Did you forget the appointment? | *I guess I did. | Maybe next time. | It finished late. :: Pregunta de sí/no sobre algo que pasó: "Creo que sí (la olvidé)".
+Let's go for a ride, it's a sunny day! | *It's the best idea! | Are we around the city? | Nothing more for me. :: Ante una invitación se acepta o se rechaza: "¡Es la mejor idea!".
+I'll be the new boss of the department. | *Congratulations! | Excuse me, sir! | It's ready for you! :: Ante una buena noticia se felicita.
+How are you today? | *Fine, thanks. | I'm sixteen. | At home. :: "How are you?" pregunta cómo estás, no la edad ni el lugar.
+Where do you live? | *Near the park. | At eight o'clock. | With pleasure. :: "Where" pide un lugar.
+What time is it? | *It's half past four. | It's Monday morning. | It's very hot today. :: "What time" pide la hora.
+Can I borrow your pen? | *Sure, here you are. | Yes, I can swim very well. | No, it isn't. :: Ante una petición: "Claro, aquí tienes".
+Thank you for your help. | *You're welcome. | See you later. | I'm sorry to hear that. :: A "gracias" se responde "con gusto / de nada".
+Would you like some coffee? | *Yes, please. | Yes, I like. | Yes, I would like. :: Ofrecimiento con "Would you like...?": "Yes, please". "I like" sin complemento es incorrecto.
+How much is this T-shirt? | *Twenty dollars. | It's blue. | Size medium. :: "How much" pregunta el precio.
+Whose bag is this? | *It's Maria's. | It's on the table. | It's heavy. :: "Whose" pregunta de quién es.
+I'm sorry I'm late. | *Don't worry. | Good idea. | See you next week. :: Ante una disculpa: "No te preocupes".
+Nice to meet you. | *Nice to meet you, too. | I'm fine, thanks. | Goodbye, see you tomorrow. :: Al conocer a alguien se responde igual: "Mucho gusto también".
+What's your favourite subject? | *Maths. | On Fridays. | My teacher. :: Pregunta por una materia: "Maths".
+How often do you play football? | *Twice a week. | For two hours. | In the park. :: "How often" pregunta la frecuencia.
+Is this seat free? | *Yes, sit down. | No, it's very expensive. | Yes, I'm free today. :: "Free" aquí es "libre/desocupado".
+I've lost my keys. | *Oh no! Where did you last see them? | That's great news for you. | Yes, I have them in my bag. :: Ante un problema se muestra preocupación y se ayuda.
+What does your father do? | *He's an engineer. | He's tall and thin. | He's fine, thank you. :: "What does he do?" pregunta la profesión.
+[A2] I failed my driving test again. | *Bad luck. You'll pass next time. | Well done! You are the best! | That's a nice car you have. :: Ante una mala noticia se consuela.
+[A2] Do you mind if I open the window? | *No, go ahead. | Yes, please do. | I don't know. :: "Do you mind...?" significa "¿te molesta?": "No, adelante" da permiso.
+[A2] Shall we meet at the café? | *OK, what time? | Yes, we did. | No, it wasn't. :: Propuesta con "Shall we": se acepta y se pide un dato.
+[A2] I'm going to Cartagena next week. | *Have a great trip! | I went last year, too. | Did you like it? :: El viaje es futuro: se desea buen viaje. "Did you like it?" sería para algo pasado.
+[A2] Could you tell me the way to the bank? | *Go straight and turn left. | It opens at nine. | I have no money. :: Pide direcciones: se dan indicaciones.
+[A2] How long have you lived here? | *For five years. | Five years ago. | In five years. :: "How long have you..." pide duración: "for".
+[A2] I'm afraid I can't come to your party. | *What a pity! | You're welcome. | Me too. :: Rechazo de invitación: "¡Qué lástima!".
+[A2] Have you ever been to Bogotá? | *Yes, I went there in 2023. | Yes, I'm going. | Yes, I am. :: "Have you ever...?" pregunta por experiencia: se responde con un ejemplo en pasado.
+[A2] Can you help me carry this box? | *Of course. It looks heavy. | No, I'm not carrying it. | It's a very big box. :: Pide ayuda: se acepta.
+[A2] Who's calling, please? | *It's Laura from the bank. | I'm fine, thanks a lot. | Call me later, please. :: Por teléfono, "¿quién habla?": se dice el nombre.
+[A2] What's the weather like today? | *Cloudy and cool. | I like it very much. | It's Tuesday. :: "What's the weather like" pide el clima.
+[A2] I think we should take a taxi. | *Good idea, it's raining. | Yes, I took it yesterday morning. | It's not mine. :: Sugerencia: se acepta con una razón.
+[A2] Excuse me, is there a pharmacy near here? | *Yes, there's one on the corner. | Yes, I'm near. | No, it's not open on Sundays. :: "Is there...?" pide si existe un lugar cercano.
+[A2] My computer isn't working. | *Have you tried restarting it? | I don't work here. | Yes, it works very well. :: Ante un problema se da una sugerencia.
+[A2] Did you enjoy the film? | *Yes, it was fantastic. | Yes, I do like it very much. | Yes, I will. :: Pregunta en pasado ("Did"): respuesta en pasado.
+[A2] Hurry up! The bus is leaving. | *Wait for me! | Take your time. | Never mind. :: El bus se va: "¡Espérenme!".
+[A2] Could I speak to Mr. Díaz, please? | *Just a moment, please. | He's speaking. | Yes, you could speak to him. :: Por teléfono: "Un momento, por favor".
+[A2] I'm really tired today. | *Why don't you go to bed early? | Me neither. | Congratulations. :: Ante cansancio se da un consejo.

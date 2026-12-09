@@ -1,0 +1,97 @@
+# PARTE 5 · Comprensión literal: leer el texto y elegir la paráfrasis correcta (3 opciones)
+# Formato: # TÍTULO | nivel
+#          párrafos del texto
+#          ---
+#          pregunta | *correcta | opción | opción :: explicación (cite la parte del texto)
+# Ideal: 9 preguntas por texto, en el orden en que aparece la información.
+
+# Mariana Pajón | A2
+Mariana Pajón is a Colombian cyclist. She was born in Medellín in 1991. She started riding a BMX bike when she was only four years old, because her older brother also rode one. At that time, she was the only girl in many races, so she often competed against boys.
+
+Mariana won her first world championship when she was nine. As an adult, she became famous around the world when she won a gold medal at the Olympic Games in London in 2012. Four years later, in Rio de Janeiro, she won gold again. In Tokyo, in 2021, she won a silver medal.
+
+BMX is a fast and dangerous sport, and riders often fall. Like many BMX riders, Mariana has had serious injuries during her career, but she has always come back to her bike. Today, she is an example for many young athletes in Colombia.
+---
+Why did Mariana start riding a BMX bike? | *Her brother rode one. | Her father gave her one. | Her school had a team. :: "...because her older brother also rode one."
+When she was a child, Mariana often | *raced against boys. | trained with her mother. | lost her races. :: "...she often competed against boys."
+How old was Mariana when she won her first world championship? | *Nine. | Four. | Twenty-one. :: "...her first world championship when she was nine."
+Mariana became famous around the world in | *2012. | 1991. | 2021. :: Se hizo famosa al ganar el oro en Londres 2012.
+How many Olympic gold medals does the text mention? | *Two. | One. | Three. :: Oro en Londres y oro en Río: dos. En Tokio fue plata.
+What happened in Tokyo? | *She won second place. | She won a gold medal. | She did not compete. :: Medalla de plata = segundo lugar.
+According to the text, BMX is | *a risky sport. | a slow sport. | a sport only for boys. :: "BMX is a fast and dangerous sport..." Risky = dangerous.
+After her injuries, Mariana | *returned to cycling. | stopped competing. | changed sports. :: "...she has always come back to her bike."
+The text says that Mariana | *is a model for young athletes. | teaches BMX in Medellín. | wants to stop riding. :: "...she is an example for many young athletes in Colombia."
+
+# My grandmother's kitchen | A2
+Every Sunday, my family visits my grandmother Rosa in Popayán. She lives in an old house with a big kitchen and a garden full of herbs. Grandma Rosa is seventy-eight, but she still cooks lunch for twelve people every week.
+
+Her most famous dish is sancocho. She starts preparing it at seven in the morning. First, she goes to the market to buy fresh chicken, potatoes, yuca and corn. She never uses vegetables from the supermarket because she says they don't have much flavour. My cousins and I help her cut the vegetables while she tells us stories about her childhood on a farm.
+
+Grandma Rosa has never written down her recipes. Last year, my mother decided to film her while she was cooking. Now we have twelve videos of her recipes, and we watch them when we miss her food. My mother wants to make a small recipe book with the videos for the whole family.
+---
+How often does the family visit Grandma Rosa? | *Once a week. | Twice a month. | Every day. :: "Every Sunday" = una vez por semana.
+Grandma Rosa's house has | *a large kitchen. | a small garden. | a new roof. :: "...an old house with a big kitchen..."
+For how many people does Grandma Rosa cook? | *Twelve. | Seven. | Seventy-eight. :: "...cooks lunch for twelve people every week."
+Where does she buy the ingredients for sancocho? | *At the market. | At the supermarket. | On her farm. :: "...she goes to the market to buy fresh chicken..."
+Why doesn't she use supermarket vegetables? | *They don't taste as good. | They are too expensive. | They are not fresh enough to cut. :: "...they don't have much flavour." Flavour = sabor.
+While the children cut vegetables, Grandma Rosa | *talks about when she was young. | goes to the market. | films the cooking. :: "...she tells us stories about her childhood..."
+What did the writer's mother do last year? | *She recorded Grandma Rosa cooking. | She wrote a recipe book. | She learned to make sancocho. :: "...decided to film her while she was cooking."
+When does the family watch the videos? | *When they want to remember her food. | Every Sunday after lunch. | When they cook for twelve people. :: "...we watch them when we miss her food."
+What is the mother's plan? | *To make a book of the recipes. | To open a restaurant. | To sell the videos. :: "...wants to make a small recipe book..."
+
+# A message from the school | A2
+Dear parents and students,
+
+The school trip to the Botanical Garden will be on Thursday, 14 May. The bus will leave the school at 7:30 a.m. and come back at 3:00 p.m. Please be at school fifteen minutes before the bus leaves.
+
+Students must wear their school uniform and comfortable shoes, because we will walk for about two hours. Please bring a hat, water and sun cream. The school will give each student a sandwich and a fruit for lunch, so you don't need to bring food. However, you can bring some money if you want to buy something at the garden shop.
+
+Every student must bring the permission form signed by a parent. Please give the form to your class teacher before Monday, 11 May. Students without a signed form cannot go on the trip and will stay at school with Mr. Ramírez.
+
+If it rains a lot, we will visit the Science Museum instead.
+
+Mrs. Gómez, Coordinator
+---
+The purpose of this message is to | *give information about a school trip. | ask parents to pay for a bus. | invite parents to a meeting. :: Toda la carta da información de la salida al Jardín Botánico.
+What time should students arrive at school on the day of the trip? | *At 7:15 a.m. | At 7:30 a.m. | At 3:00 p.m. :: Quince minutos antes de las 7:30 son las 7:15.
+Why do students need comfortable shoes? | *They will walk a lot. | They will play sports. | The uniform is new. :: "...because we will walk for about two hours."
+What do students NOT need to bring? | *Lunch. | Water. | A hat. :: "The school will give each student a sandwich and a fruit..."
+Students can use money to | *buy something at a shop. | pay for lunch. | pay for the bus. :: "...if you want to buy something at the garden shop."
+When is the last day to give the form? | *Before 11 May. | On 14 May. | After the trip. :: "...before Monday, 11 May."
+Who receives the permission form? | *The class teacher. | Mrs. Gómez. | Mr. Ramírez. :: "...give the form to your class teacher..."
+What happens to students who don't have the form? | *They stay at school. | They go to the museum. | They pay extra money. :: "...will stay at school with Mr. Ramírez."
+What will happen if the weather is very bad? | *They will go to a different place. | They will stay at school. | They will go on another day. :: "If it rains a lot, we will visit the Science Museum instead."
+
+# The street dog who found a home | A2
+Last year, a small brown dog started sleeping outside a bakery in Bucaramanga. Nobody knew where he came from. Mr. Ortiz, the owner of the bakery, gave him water and some old bread every morning. The customers called the dog "Pancho".
+
+Pancho was very friendly. He waited at the door and walked with children to the school on the corner. Soon, he became famous in the neighbourhood. A student took a photo of Pancho and shared it on social media. In two days, the photo had more than ten thousand likes.
+
+One day, Pancho didn't come to the bakery. Mr. Ortiz and the neighbours looked for him everywhere. They found him at a vet. A car had hit him, but a woman had taken him there. The dog had a broken leg. Mr. Ortiz paid the vet and took Pancho home with him. Now Pancho lives with Mr. Ortiz's family, but he still goes to the bakery every day.
+---
+Where did the dog sleep at first? | *Outside a bakery. | Inside a school. | At a vet. :: "...started sleeping outside a bakery..."
+What did Mr. Ortiz give the dog? | *Food and water. | A bed and a toy. | Medicine. :: "...gave him water and some old bread..."
+Who gave the dog his name? | *The bakery's customers. | Mr. Ortiz's children. | A student. :: "The customers called the dog 'Pancho'."
+What did Pancho do with the children? | *He went with them to school. | He played football with them. | He ate their lunch. :: "...walked with children to the school on the corner."
+Why did Pancho become famous on the internet? | *A photo of him was very popular. | He appeared on TV. | A newspaper wrote about him. :: "In two days, the photo had more than ten thousand likes."
+Why did the neighbours look for Pancho? | *He didn't arrive at the bakery. | He bit a child. | He took some bread. :: "One day, Pancho didn't come to the bakery."
+Who took Pancho to the vet? | *A woman. | Mr. Ortiz. | A student. :: "...a woman had taken him there."
+What was wrong with Pancho? | *He had a broken leg. | He was very hungry. | He was lost in another city. :: "The dog had a broken leg."
+Today, Pancho | *visits the bakery daily. | lives at the bakery. | sleeps at the vet. :: "...he still goes to the bakery every day."
+
+# Learning to swim at 40 | A2
+Carlos Mejía is a taxi driver from Barranquilla. Although he lived near the sea all his life, he never learned to swim. When he was a child, his family was very poor and there were no swimming classes in his neighbourhood. He was also afraid of the water after a bad experience at the beach.
+
+Two years ago, when he was forty, his daughter Lucía started swimming lessons. Carlos took her to the pool three times a week and watched her from a chair. One day the teacher asked him, "Why don't you try?" Carlos laughed and said he was too old. But the teacher told him that one of her students was seventy years old.
+
+Carlos started classes in the evening, after work. The first month was very difficult. He couldn't put his face in the water. After six months, he could swim fifty metres. Last December, he swam in the sea with Lucía for the first time. "It was the happiest day of my life," he says.
+---
+What is Carlos's job? | *He drives a taxi. | He teaches swimming. | He works at the beach. :: "Carlos Mejía is a taxi driver..."
+Why didn't Carlos learn to swim as a child? | *His family didn't have money. | He lived far from the sea. | His father didn't let him. :: "...his family was very poor and there were no swimming classes..."
+How did Carlos feel about water? | *He was scared of it. | He loved it. | He didn't think about it. :: "He was also afraid of the water..."
+How often did Lucía have lessons? | *Three times a week. | Every evening. | Once a week. :: "...three times a week..."
+What did Carlos do while Lucía swam? | *He sat and watched her. | He swam in another pool. | He waited in his taxi. :: "...watched her from a chair."
+Why did the teacher talk about a seventy-year-old student? | *To show Carlos he was not too old. | To ask Carlos for help. | To explain why classes were expensive. :: Responde a "he was too old" con el ejemplo de alguien de setenta años.
+When did Carlos take his classes? | *After work. | In the morning. | At the weekend. :: "Carlos started classes in the evening, after work."
+What was difficult for Carlos at first? | *Putting his face under water. | Swimming fifty metres. | Getting to the pool. :: "He couldn't put his face in the water."
+What happened last December? | *Carlos swam in the sea with his daughter. | Lucía won a competition. | Carlos started his classes. :: "...he swam in the sea with Lucía for the first time."

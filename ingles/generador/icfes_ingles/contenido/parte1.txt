@@ -1,0 +1,77 @@
+# PARTE 1 · Vocabulario: emparejar descripciones con palabras.
+# Formato:  # TEMA: título | nivel
+#           palabra (traducción) = descripción en inglés
+# Regla de autor: dentro de un tema, cada descripción solo puede corresponder a SU palabra.
+# Cada bloque usa 8 palabras del tema: 1 de ejemplo, 5 preguntas y 2 que sobran.
+
+# TEMA: At the mall | A1
+cinema (cine) = This is a place to see movies.
+elevator (ascensor) = People get on this to go up to different floors.
+bookstore (librería) = This is a shop to find things to read.
+café (cafetería) = People buy a cup of coffee here.
+supermarket (supermercado) = This is a place to go shopping for vegetables and milk.
+parking lot (parqueadero) = People leave their cars here.
+toy store (juguetería) = Children can find dolls and games in this shop.
+food court (zona de comidas) = A big area with many small restaurants.
+shoe store (zapatería) = You buy boots and sneakers here.
+restroom (baño) = You wash your hands here.
+
+# TEMA: At school | A1
+classroom (salón de clase) = Students sit here with the teacher to have lessons.
+library (biblioteca) = You can borrow books from this place.
+playground (patio de juegos) = Children run and play here during the break.
+principal (rector) = This person is the head of the school.
+backpack (morral) = Students carry their books in this.
+notebook (cuaderno) = You write your class notes in this.
+eraser (borrador) = You use this to clean a pencil mistake.
+ruler (regla) = You use this to draw a straight line.
+timetable (horario) = This paper shows what subjects you have each day.
+uniform (uniforme) = Students wear these same clothes every school day.
+
+# TEMA: In the house | A1
+kitchen (cocina) = People cook meals in this room.
+bedroom (habitación) = You sleep in this room.
+garden (jardín) = Flowers and plants grow here, outside the house.
+fridge (nevera) = You keep milk and meat cold in this.
+stairs (escaleras) = You walk up these to go to the second floor.
+sofa (sofá) = Two or three people can sit on this in the living room.
+mirror (espejo) = You look at yourself in this.
+garage (garaje) = The family car stays here at night.
+roof (techo) = This is on the top of the house and protects it from the rain.
+shower (ducha) = You stand under this to wash your body.
+
+# TEMA: Jobs | A2
+nurse (enfermera) = This person helps doctors and takes care of patients.
+pilot (piloto) = This person flies planes.
+farmer (granjero) = This person grows food and keeps animals in the country.
+waiter (mesero) = This person brings food to your table in a restaurant.
+mechanic (mecánico) = This person repairs cars.
+firefighter (bombero) = This person stops fires.
+dentist (odontólogo) = This person looks after your teeth.
+journalist (periodista) = This person writes the news.
+plumber (plomero) = This person fixes water pipes in a house.
+librarian (bibliotecario) = This person works with books and helps readers find them.
+
+# TEMA: Travel | A2
+passport (pasaporte) = You need this document to travel to another country.
+suitcase (maleta) = You put your clothes in this when you travel.
+ticket (tiquete) = You buy this to get on a bus, train or plane.
+map (mapa) = This shows you the roads and places of a city.
+hotel (hotel) = You pay to sleep in a room here when you are on holiday.
+tourist (turista) = This person visits a place for pleasure.
+airport (aeropuerto) = Planes arrive and leave from here.
+guide (guía) = This person shows visitors around a city or a museum.
+souvenir (recuerdo) = A small thing you buy to remember a trip.
+beach (playa) = You can swim in the sea and lie on the sand here.
+
+# TEMA: Health | A2
+headache (dolor de cabeza) = You have this when your head hurts.
+pharmacy (farmacia) = You buy medicine in this shop.
+ambulance (ambulancia) = This vehicle takes sick people to the hospital fast.
+thermometer (termómetro) = You use this to check if you have a fever.
+bandage (venda) = You put this around a cut or an injured arm.
+appointment (cita) = A time you agree to see the doctor.
+vegetables (verduras) = Carrots and tomatoes are healthy examples of these.
+exercise (ejercicio) = Running and swimming are good kinds of this.
+patient (paciente) = A person who is getting help from a doctor.
+toothbrush (cepillo de dientes) = You use this to clean your teeth.

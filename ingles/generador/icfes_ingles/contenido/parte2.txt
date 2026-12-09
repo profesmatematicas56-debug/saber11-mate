@@ -1,0 +1,40 @@
+# PARTE 2 · ¿Dónde puede ver este aviso? (3 opciones)
+# Formato: aviso (use / para salto de línea) | *opción correcta | opción | opción :: explicación en español
+# Nivel A1 salvo que se indique con [A2] al inicio.
+
+Silence, please! | *in a library | in a shop | in a cafeteria :: Se pide silencio donde la gente lee o estudia: la biblioteca.
+Don't feed the monkeys! | *at a zoo | at a playground | at a supermarket :: "Monkeys" (monos) se ven en el zoológico.
+Lunch 12:00 – 2:30 p.m. / Dinner 7:00 – 10:30 p.m. | *at a restaurant | at a school | at a cinema :: Horarios de almuerzo y cena: un restaurante.
+Please wash your hands before returning to work. | *in a restroom | in a classroom | in a bus :: Lavarse las manos antes de volver al trabajo: un baño de empleados.
+Platform 3: trains to the airport | *at a station | at a bank | at a hospital :: "Platform" (andén) y "trains": una estación de tren.
+Keep off the grass | *in a park | in a kitchen | in an office :: "Grass" (césped): un parque.
+Visiting hours: 2 p.m. – 6 p.m. | *at a hospital | at a gym | at a beach :: Horario de visitas a pacientes: un hospital.
+Fasten your seat belt | *on a plane | in a museum | in a library :: Abrocharse el cinturón: en un avión (o carro).
+No swimming after 6 p.m. | *at a swimming pool | at a bakery | at a cinema :: Prohibido nadar: una piscina.
+Return books within 15 days | *in a library | in a bookstore | in a post office :: Devolver libros prestados: biblioteca. En la librería se compran, no se devuelven.
+Mind the step | *at a door or entrance | on a cereal box | on a T-shirt :: "Cuidado con el escalón": en una puerta o entrada.
+Check-in: 3 p.m. / Check-out: 12 noon | *at a hotel | at a school | at a farm :: Horas de entrada y salida de huéspedes: un hotel.
+Out of order | *on a broken machine | on a birthday card | on a menu :: "Fuera de servicio": en una máquina dañada.
+Fresh bread every morning! | *at a bakery | at a bank | at a dentist's :: Pan fresco: una panadería.
+Please do not touch the paintings. | *in a museum | in a garden | in a classroom :: Pinturas que no se tocan: un museo.
+Turn off your phone during the film. | *at a cinema | at a market | at a bus stop :: "Film" (película): el cine.
+Shake well before use. | *on a medicine bottle | on a school bag | on a door :: Agitar antes de usar: un frasco de medicina.
+Staff only | *on an office door | on a cake | on a postcard :: "Solo personal autorizado": la puerta de una oficina o bodega.
+Sale! 50% off all shoes | *in a shoe shop | in a hospital | in a library :: Descuento en zapatos: una zapatería.
+Children under 12 must be with an adult. | *at a swimming pool | on a pencil | on a bus ticket :: Norma de seguridad para niños: piscina.
+Exit | *above a door | on a plate | in a newspaper :: "Salida": encima de una puerta.
+Please take a number and wait. | *at a bank | in a park | on a beach :: Tomar un turno y esperar: un banco (o una oficina de servicio).
+Gate closes 20 minutes before departure | *at an airport | at a library | at a hospital :: "Gate" y "departure": el aeropuerto.
+Wet floor | *in a corridor | on a menu | on a book cover :: "Piso mojado": un pasillo o baño.
+Today's special: chicken soup | *in a restaurant | in a garage | at a museum :: "Plato del día": un restaurante.
+Quiet: exam in progress | *outside a classroom | at a football stadium | at a party :: Examen en curso: afuera de un salón.
+[A2] Lost property: ask at the information desk | *at a train station | on a menu | in a bedroom :: Objetos perdidos y punto de información: estación.
+[A2] Repairs while you wait | *at a shoe repair shop | at a zoo | in a classroom :: Reparación mientras espera: un taller (de zapatos, celulares...).
+[A2] All tickets must be shown to the driver. | *on a bus | in a kitchen | in a library :: Mostrar el tiquete al conductor: un bus.
+[A2] Rooms available. Breakfast included. | *at a hotel | at a hospital | at a cinema :: Habitaciones y desayuno: un hotel.
+[A2] Do not leave bags unattended. | *at an airport | in a garden | on a birthday card :: No dejar maletas solas: aeropuerto o terminal.
+[A2] Please recycle: paper, plastic, glass | *next to rubbish bins | on a T-shirt | in a swimming pool :: Reciclar: junto a las canecas de basura.
+[A2] Lifeguard on duty 9 a.m. – 5 p.m. | *at a beach | at a library | at a bank :: Salvavidas: playa (o piscina).
+[A2] Mobile phones must be switched off in the operating area. | *in a hospital | in a supermarket | at a beach :: Zona de cirugías: hospital.
+[A2] Please keep your ticket. You will need it to leave. | *in a parking lot | in a park | in a bedroom :: Guardar el tiquete para salir: parqueadero.
+[A2] Gym members only. Show your card at reception. | *at a sports centre | at a bakery | at a bus stop :: Socios de gimnasio: centro deportivo.
