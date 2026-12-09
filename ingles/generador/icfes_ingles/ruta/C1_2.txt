@@ -1,0 +1,77 @@
+NIVEL: C1.2 | Estilo y matices
+
+LECCIÓN: Never have I... | Inversion | Formal and literary English
+V: seldom = rara vez
+V: hardly = apenas
+V: scarcely = escasamente
+V: under no circumstances = bajo ninguna circunstancia
+V: no sooner = tan pronto
+V: little = poco (con énfasis)
+S: Never have I seen such a beautiful sunset. = Nunca había visto un atardecer tan hermoso.
+S: Rarely do we get the chance to travel together. = Rara vez tenemos la oportunidad de viajar juntos.
+S: Under no circumstances should you open this door. = Bajo ninguna circunstancia debes abrir esta puerta.
+S: Hardly had we arrived when it started to rain. = Apenas habíamos llegado cuando empezó a llover.
+S: No sooner had she left than the phone rang. = Tan pronto ella se fue, sonó el teléfono.
+S: Little did they know what was about to happen. = Poco sabían lo que estaba a punto de pasar.
+S: Not until the end did I understand the story. = No entendí la historia sino hasta el final.
+S: Only then did he realize his mistake. = Solo entonces se dio cuenta de su error.
+G: Seldom {*do we see|we see|we do see :: Después de un adverbio negativo al inicio, se invierte: auxiliar + sujeto.} snow in this city.
+G: No sooner {*had I sat|I had sat|did I sat :: Estructura fija: No sooner had + sujeto + participio... than.} down than the bell rang.
+G: Not only {*did she win|she won|won she :: Inversión con "Not only" al inicio: did + sujeto + verbo base.} the race, but she also broke the record.
+
+LECCIÓN: What I need is... | Cleft sentences | Opinions and emphasis
+V: emphasis = énfasis
+V: the reason why = la razón por la que
+V: what = lo que
+V: it was ... that = fue ... quien / lo que
+V: all I want = lo único que quiero
+V: the thing is = el asunto es que
+S: What I need is a long holiday. = Lo que necesito son unas largas vacaciones.
+S: It was my grandmother who taught me to read. = Fue mi abuela quien me enseñó a leer.
+S: All I want is to finish this project. = Lo único que quiero es terminar este proyecto.
+S: The reason why I called is to apologize. = La razón por la que llamé es para disculparme.
+S: It is the cost that worries most families. = Es el costo lo que más preocupa a las familias.
+S: What surprised me was his honesty. = Lo que me sorprendió fue su honestidad.
+S: The thing is, we don't have enough time. = El asunto es que no tenemos suficiente tiempo.
+S: It wasn't until midnight that they finished. = No fue sino hasta la medianoche que terminaron.
+G: {*What|That|Which :: Oración hendida: What + sujeto + verbo + is/was...} I love about Bogotá is the food.
+G: It was Ana {*who|what|which :: Oración hendida con persona: It was + persona + who.} found the solution.
+G: {*All|Everything that|What all :: "All I need is..." = lo único que necesito.} I need is some rest.
+
+LECCIÓN: Furthermore, ... | Advanced cohesion | Specialized topics: health and economy
+V: furthermore = además
+V: nevertheless = no obstante
+V: consequently = en consecuencia
+V: in contrast = en contraste
+V: on the whole = en general
+V: namely = a saber
+S: The plan is expensive; furthermore, it is risky. = El plan es costoso; además, es riesgoso.
+S: The economy grew; nevertheless, poverty increased. = La economía creció; no obstante, la pobreza aumentó.
+S: Interest rates rose and, consequently, loans became more expensive. = Las tasas de interés subieron y, en consecuencia, los préstamos se encarecieron.
+S: Urban areas have more doctors; in contrast, rural areas have few. = Las zonas urbanas tienen más médicos; en contraste, las rurales tienen pocos.
+S: On the whole, the vaccine campaign was a success. = En general, la campaña de vacunación fue un éxito.
+S: Two factors explain the crisis, namely inflation and unemployment. = Dos factores explican la crisis, a saber, la inflación y el desempleo.
+S: The former is cheaper, while the latter is faster. = El primero es más barato, mientras que el segundo es más rápido.
+S: As a result, many families changed their habits. = Como resultado, muchas familias cambiaron sus hábitos.
+G: The treatment is effective; {*nevertheless|furthermore|consequently :: Contraste ("pero tiene efectos secundarios"): nevertheless.}, it has side effects.
+G: Prices went up; {*consequently|nevertheless|in contrast :: Consecuencia: consequently.}, people bought less.
+G: The course is free; {*furthermore|nevertheless|in contrast :: Se suma otra ventaja: furthermore.}, it includes a certificate.
+
+LECCIÓN: A sea of faces | Figurative language | Literature and media
+V: metaphor = metáfora
+V: simile = símil (comparación)
+V: irony = ironía
+V: heart of gold = corazón de oro
+V: the tip of the iceberg = la punta del iceberg
+V: a storm of criticism = una ola de críticas
+S: She has a heart of gold. = Ella tiene un corazón de oro.
+S: These problems are only the tip of the iceberg. = Estos problemas son solo la punta del iceberg.
+S: The decision caused a storm of criticism. = La decisión desató una ola de críticas.
+S: He was as brave as a lion. = Él era tan valiente como un león.
+S: Time is money, as the saying goes. = El tiempo es oro, como dice el refrán.
+S: The classroom was a zoo after the break. = El salón era un zoológico después del descanso.
+S: What a lovely day, he said, as the rain fell. = Qué día tan bonito, dijo él, mientras caía la lluvia.
+S: The city never sleeps. = La ciudad nunca duerme.
+G: "He is as busy as a bee" is an example of a {*simile|metaphor|irony :: Compara usando "as... as": símil.}.
+G: "My brother is a couch potato" is a {*metaphor|simile|fact :: Dice que es algo sin "like/as": metáfora.}.
+G: Saying "Great weather!" during a storm is an example of {*irony|simile|metaphor :: Decir lo contrario de lo que pasa: ironía.}.

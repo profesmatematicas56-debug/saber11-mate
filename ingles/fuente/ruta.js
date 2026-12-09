@@ -122,7 +122,7 @@ VISTAS.ruta = () => {
     html += `<button class="nodo quiz ${q?.aprobado ? 'hecha' : abierto ? 'actual' : 'bloq'}" data-q="${k}" ${abierto ? '' : 'disabled'}>
       <span class="bola">🏆</span><span class="et"><b>Prueba ${esc(n.codigo)}</b><small>${q ? `Mejor: ${q.mejor} %` : todas ? 'Aprueba con 80 % para abrir el siguiente nivel' : 'Si ya sabes este nivel, apruébala y salta al siguiente'}</small></span></button></div>`;
   });
-  html += '<p class="nota">Las lecciones van de A1.1 a B1.2, el nivel más alto que mide el ICFES. Los niveles B2 a C2 vendrán después.</p>';
+  html += '<p class="nota">Las lecciones van de A1.1 a C1.2. El ICFES mide hasta B1; B2 y C1 son para quien quiera ir más allá.</p>';
   vista(html);
   document.querySelectorAll('[data-j]').forEach(b => b.onclick = () => { const n = RUTA.niveles[+b.dataset.k]; empezar('leccion', n, n.lecciones[+b.dataset.j]); });
   document.querySelectorAll('[data-q]').forEach(b => b.onclick = () => empezar('quiz', RUTA.niveles[+b.dataset.q]));

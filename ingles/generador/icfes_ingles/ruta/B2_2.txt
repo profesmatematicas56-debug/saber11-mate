@@ -1,0 +1,77 @@
+NIVEL: B2.2 | Ciencia, ética y consumo
+
+LECCIÓN: I wish I could... | Wish / If only | Consumerism
+V: wish = desear
+V: afford = permitirse (pagar)
+V: brand = marca
+V: advertising = publicidad
+V: impulse = impulso
+V: regret = arrepentirse
+S: I wish I could afford a new laptop. = Ojalá pudiera comprarme un portátil nuevo.
+S: If only I hadn't bought those expensive shoes. = Ojalá no hubiera comprado esos zapatos tan caros.
+S: She wishes she had more free time. = Ella quisiera tener más tiempo libre.
+S: I wish you would stop checking your phone. = Ojalá dejaras de revisar el celular.
+S: Advertising makes us want things we don't need. = La publicidad nos hace querer cosas que no necesitamos.
+S: He regrets spending all his savings on clothes. = Él se arrepiente de gastar todos sus ahorros en ropa.
+S: Many people buy famous brands on impulse. = Mucha gente compra marcas famosas por impulso.
+S: If only shops were closed on Sundays. = Ojalá las tiendas cerraran los domingos.
+G: I wish I {*knew|know|will know :: Deseo sobre el presente: wish + pasado simple.} the answer.
+G: If only I {*had listened|listened|would listen :: Arrepentimiento sobre el pasado: if only + pasado perfecto.} to my mother yesterday.
+G: I wish my neighbors {*would stop|stop|stopped to :: Queja sobre algo que molesta: wish + would + verbo.} making so much noise.
+
+LECCIÓN: It must be... | Modals of deduction | Science
+V: evidence = evidencia
+V: experiment = experimento
+V: researcher = investigador
+V: discovery = descubrimiento
+V: species = especie
+V: likely = probable
+S: The lights are on, so someone must be at home. = Las luces están prendidas, así que alguien debe de estar en casa.
+S: That can't be true; there is no evidence. = Eso no puede ser cierto; no hay evidencia.
+S: The researchers might find a cure soon. = Los investigadores podrían encontrar una cura pronto.
+S: The dinosaurs must have died very quickly. = Los dinosaurios deben de haber muerto muy rápido.
+S: She can't have finished the experiment already. = Ella no puede haber terminado ya el experimento.
+S: This species may have come from Asia. = Esta especie puede haber venido de Asia.
+S: It is likely that the discovery will change medicine. = Es probable que el descubrimiento cambie la medicina.
+S: He could have made a mistake in the calculations. = Él pudo haber cometido un error en los cálculos.
+G: He has been working all day. He {*must be|can't be|mustn't be :: Deducción casi segura en presente: must be.} tired.
+G: She {*can't have seen|mustn't have seen|can't see :: Deducción negativa sobre el pasado ("last night"): can't have + participio.} the film last night; it opens next week.
+G: I'm not sure where Juan is. He {*might be|must be|can't be :: Posibilidad (no seguridad): might be.} at the library.
+
+LECCIÓN: She claimed that... | Advanced reported speech | Ethics
+V: claim = afirmar
+V: deny = negar
+V: admit = admitir
+V: warn = advertir
+V: suggest = sugerir
+V: fair = justo
+S: The minister denied taking the money. = El ministro negó haber tomado el dinero.
+S: She admitted that she had copied the answers. = Ella admitió que había copiado las respuestas.
+S: The doctor warned me not to eat so much sugar. = El médico me advirtió que no comiera tanta azúcar.
+S: He suggested that we should report the problem. = Él sugirió que reportáramos el problema.
+S: They claimed the experiment was completely fair. = Ellos afirmaron que el experimento era totalmente justo.
+S: The teacher asked us whether we had told the truth. = La profesora nos preguntó si habíamos dicho la verdad.
+S: My friend promised to keep the secret. = Mi amiga prometió guardar el secreto.
+S: The company apologized for selling our data. = La empresa pidió disculpas por vender nuestros datos.
+G: He denied {*breaking|to break|break :: "Deny" va seguido de verbo con -ing.} the window.
+G: She warned us {*not to touch|to not touching|don't touch :: Advertencia negativa: warn + persona + not to + verbo.} the cables.
+G: The boss suggested {*that we take|us to take|we to take :: "Suggest" no va con persona + to; se usa "that we (should) take" o "taking".} a break.
+
+LECCIÓN: Not only... but also | Complex clauses and connectors | Science and ethics
+V: whereas = mientras que (contraste)
+V: despite = a pesar de
+V: therefore = por lo tanto
+V: unless = a menos que
+V: as long as = siempre y cuando
+V: in order to = con el fin de
+S: Despite the risks, the scientists continued the research. = A pesar de los riesgos, los científicos continuaron la investigación.
+S: You can use the lab as long as you wear gloves. = Puedes usar el laboratorio siempre y cuando uses guantes.
+S: We won't publish the results unless they are confirmed. = No publicaremos los resultados a menos que se confirmen.
+S: Some people support animal testing, whereas others oppose it. = Algunos apoyan los experimentos con animales, mientras que otros se oponen.
+S: The data was incomplete; therefore, the study was repeated. = Los datos estaban incompletos; por lo tanto, se repitió el estudio.
+S: They used robots in order to reduce human error. = Usaron robots con el fin de reducir el error humano.
+S: Not only is cloning expensive, but it is also controversial. = La clonación no solo es costosa, sino que también es polémica.
+S: What worries me is how the data will be used. = Lo que me preocupa es cómo se usarán los datos.
+G: {*Despite|Although|However :: "Despite" + sustantivo o -ing ("the rain").} the rain, the match continued.
+G: You won't pass {*unless|if|as long as :: "A menos que estudies": unless + afirmativo.} you study.
+G: She saved money {*in order to|for to|in order for :: Propósito: in order to + verbo.} buy a microscope.

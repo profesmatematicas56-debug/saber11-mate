@@ -222,7 +222,7 @@ VISTAS.inicio = () => {
   </div>
   ${pend ? `<button class="opcion-menu grande" id="seguir"><span class="em">▶</span><div><b>Continuar: ${esc(S.titulo)}</b><br><span>Vas en la ${S.resp.filter(x => x !== null).length} de ${S.ids.length}</span></div></button>` : ''}
   <div class="menu" style="margin-top:10px">
-    ${RUTA ? `<button class="opcion-menu grande ruta-btn" data-ir="ruta"><span class="em">🗺️</span><div><b>Ruta de inglés A1 → B1</b><br><span>${resumenRuta()}</span></div></button>` : ''}
+    ${RUTA ? `<button class="opcion-menu grande ruta-btn" data-ir="ruta"><span class="em">🗺️</span><div><b>Ruta de inglés A1 → C1</b><br><span>${resumenRuta()}</span></div></button>` : ''}
     <button class="opcion-menu grande" id="rapida"><span class="em">⚡</span><div><b>Práctica rápida</b><br><span>11 preguntas cortas (partes 1 a 3), con explicación al responder</span></div></button>
     <button class="opcion-menu" data-ir="simulacro"><span class="em">📝</span><b>Simulacro</b><span>Las 7 partes, unas 55 preguntas</span></button>
     <button class="opcion-menu" data-ir="partes"><span class="em">🎯</span><b>Por parte</b><span>Vocabulario, avisos, lectura…</span></button>
@@ -404,7 +404,7 @@ VISTAS.acerca = () => {
     <p>Tiene 7 partes y evalúa lectura, gramática y vocabulario. No evalúa escucha, habla ni escritura. Los niveles que reporta el ICFES llegan hasta B1.</p>
     <ul class="lista">${Object.entries(BANCO.partes).map(([n, p]) => `<li><div class="crece"><b>${esc(p.nombre)}</b><br><small>${esc(p.evalua)} · ${Math.round(100 * BANCO.pesos[n])} % del examen</small></div></li>`).join('')}</ul></div>
   <div class="tarjeta"><h3 style="margin-top:0">La ruta de inglés</h3>
-    <p>Lecciones cortas de A1.1 a B1.2, organizadas por los subniveles del Marco Común Europeo (MCER). Cada lección mezcla emparejar palabras, ordenar oraciones, traducir, escuchar y escribir lo que oyes. Lo que fallas vuelve a salir al final. La prueba de cada subnivel se aprueba con 80 % y abre el siguiente.</p>
+    <p>Lecciones cortas de A1.1 a C1.2, organizadas por los subniveles del Marco Común Europeo (MCER). Cada lección mezcla emparejar palabras, ordenar oraciones, traducir, escuchar y escribir lo que oyes. Lo que fallas vuelve a salir al final. La prueba de cada subnivel se aprueba con 80 % y abre el siguiente.</p>
     <p class="nota">La voz es la del celular: no gasta datos ni envía nada. Si tu celular no tiene voz en inglés, los ejercicios de escuchar se cambian por lectura.</p></div>
   <div class="tarjeta"><h3 style="margin-top:0">De dónde salen las preguntas</h3>
     <p>${esc(BANCO.fuente)} Hay ${BANCO.preguntas.length} preguntas. Un programa revisa cada una antes de publicarla (opciones repetidas, una sola respuesta marcada, que las citas de las explicaciones estén en el texto, entre otras cosas) y el docente las revisa a mano.</p>

@@ -1,0 +1,77 @@
+NIVEL: B2.1 | Tecnología, trabajo y poder
+
+LECCIÓN: If I had known... | Third conditional | Work
+V: hire = contratar
+V: fire = despedir
+V: salary = salario
+V: deadline = fecha límite
+V: interview = entrevista
+V: promotion = ascenso
+S: If I had known about the interview, I would have prepared. = Si hubiera sabido de la entrevista, me habría preparado.
+S: She would have got the job if she had arrived on time. = Ella habría conseguido el trabajo si hubiera llegado a tiempo.
+S: If they had paid better salaries, nobody would have left. = Si hubieran pagado mejores salarios, nadie se habría ido.
+S: We wouldn't have missed the deadline if we had started earlier. = No habríamos incumplido la fecha límite si hubiéramos empezado antes.
+S: What would you have done if they had fired you? = ¿Qué habrías hecho si te hubieran despedido?
+S: He got a promotion after only one year. = Él consiguió un ascenso después de solo un año.
+S: The company hired fifty new engineers last month. = La empresa contrató a cincuenta ingenieros nuevos el mes pasado.
+S: If you had asked me, I would have helped you. = Si me hubieras preguntado, te habría ayudado.
+G: If she had studied harder, she {*would have passed|would pass|had passed :: Tercer condicional: would have + participio.} the exam.
+G: If we {*had left|left|would have left :: En la parte con "if" del tercer condicional va el pasado perfecto.} earlier, we wouldn't have missed the bus.
+G: I {*wouldn't have known|didn't know|won't know :: Resultado imaginario en el pasado: wouldn't have + participio.} if you hadn't told me.
+
+LECCIÓN: It has been designed... | Full passive | Technology
+V: device = dispositivo
+V: software = programa / software
+V: update = actualización
+V: data = datos
+V: network = red
+V: launch = lanzar
+S: A new version of the app is being developed. = Se está desarrollando una nueva versión de la aplicación.
+S: The data has been stolen by hackers. = Los datos han sido robados por piratas informáticos.
+S: The software will be updated next week. = El programa será actualizado la próxima semana.
+S: The phone was launched in three countries at once. = El celular fue lanzado en tres países a la vez.
+S: Personal data should be protected by law. = Los datos personales deberían estar protegidos por la ley.
+S: The network had been attacked before the problem was found. = La red había sido atacada antes de que encontraran el problema.
+S: Millions of devices are sold every year. = Se venden millones de dispositivos cada año.
+S: The results are going to be announced tomorrow. = Los resultados van a ser anunciados mañana.
+G: The bridge {*is being repaired|is repairing|being repaired :: Pasiva en presente continuo: is being + participio.} at the moment.
+G: The emails {*have been deleted|have deleted|has been deleted :: Pasiva en presente perfecto con sujeto plural: have been + participio.} by mistake.
+G: The new law {*will be approved|will approve|will approved :: Pasiva en futuro: will be + participio.} next year.
+
+LECCIÓN: I had my phone repaired | Causatives | Services and technology
+V: repair = reparar
+V: cut = cortar
+V: deliver = entregar a domicilio
+V: install = instalar
+V: check = revisar
+V: paint = pintar
+S: I had my phone repaired yesterday. = Mandé a reparar mi celular ayer.
+S: She gets her hair cut every month. = Ella se hace cortar el pelo cada mes.
+S: We are having the house painted. = Estamos mandando a pintar la casa.
+S: You should get your eyes checked. = Deberías hacerte revisar los ojos.
+S: They had the internet installed last week. = Les instalaron el internet la semana pasada.
+S: My boss made me work on Sunday. = Mi jefe me hizo trabajar el domingo.
+S: Can you get the package delivered to my office? = ¿Puedes hacer que entreguen el paquete en mi oficina?
+S: The teacher let us use calculators. = El profesor nos dejó usar calculadoras.
+G: I need to have my car {*fixed|fix|fixing :: Causativo: have + objeto + participio.} before the trip.
+G: My parents made me {*clean|to clean|cleaned :: "Make someone do": verbo base sin "to".} my room.
+G: She got her nails {*done|do|did :: Causativo con "get": get + objeto + participio.} for the party.
+
+LECCIÓN: Politics and society | Second conditional review | Politics
+V: election = elección
+V: vote = votar
+V: law = ley
+V: citizen = ciudadano
+V: corruption = corrupción
+V: candidate = candidato
+S: If I were eighteen, I would vote in the election. = Si tuviera dieciocho años, votaría en la elección.
+S: Citizens have the right to protest peacefully. = Los ciudadanos tienen derecho a protestar pacíficamente.
+S: The candidate promised to fight corruption. = El candidato prometió luchar contra la corrupción.
+S: A new law was passed to protect the environment. = Se aprobó una nueva ley para proteger el medio ambiente.
+S: If more young people voted, politicians would listen to them. = Si más jóvenes votaran, los políticos los escucharían.
+S: Many people don't trust the government. = Mucha gente no confía en el gobierno.
+S: What would you change if you were mayor? = ¿Qué cambiarías si fueras alcalde?
+S: Voting is both a right and a duty. = Votar es un derecho y un deber.
+G: If the government {*invested|invests|would invest :: Segundo condicional: If + pasado simple.} more in education, the country would grow.
+G: If I were the mayor, I {*would build|will build|built :: Resultado: would + verbo base.} more parks.
+G: People {*would trust|trusted|will trust :: Segundo condicional, resultado: would + verbo base.} politicians more if there were less corruption.
