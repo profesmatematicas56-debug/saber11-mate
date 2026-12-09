@@ -216,7 +216,8 @@ async function enviarCola() {
       await fetch(CFG.hojaURL, { method: 'POST', mode: 'no-cors', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(E.cola[0]) });
       E.cola.shift(); guardar();
     }
-  } catch { /* sin señal: se reintenta al volver internet */ }
+    const n = $('#envio'); if (n) n.textContent = 'Resultado enviado a tu docente.';
+  } catch { const n = $('#envio'); if (n) n.textContent = 'Sin internet: tu resultado se enviará a tu docente cuando vuelva la señal.'; }
   enviando = false;
 }
 addEventListener('online', () => { $('#estado-red').hidden = true; enviarCola(); });
@@ -455,7 +456,7 @@ VISTAS.resultado = () => {
   ${temas.length ? `<div class="tarjeta"><h3 style="margin-top:0">Temas para repasar</h3>${temas.length > 8 ? `<p class="sub">Los 8 con más errores de ${temas.length}.</p>` : ''}<ul class="lista">${temas.slice(0, 8).map(([t, k]) => `<li><div class="crece">${esc(t)}<br><small>${k} ${k > 1 ? 'errores' : 'error'}</small></div><button class="btn chico" data-t="${esc(t)}">Practicar</button></li>`).join('')}</ul></div>` : ''}
   <button class="btn" id="rev">Revisar pregunta por pregunta</button>
   <button class="btn sec" id="ini">Volver al inicio</button>
-  ${CFG.hojaURL ? `<p class="nota" style="text-align:center">${E.cola.length ? 'El resultado se enviará a tu docente cuando haya internet.' : 'Resultado enviado a tu docente.'}</p>` : ''}
+  ${CFG.hojaURL ? `<p class="nota" id="envio" style="text-align:center">${E.cola.length ? 'Enviando tu resultado a tu docente…' : 'Resultado enviado a tu docente.'}</p>` : ''}
   <p class="nota" style="text-align:center">El porcentaje es de esta práctica; no equivale al puntaje oficial del ICFES, que se calcula con otro modelo.</p>`);
   $('#rev').onclick = () => { S.i = 0; guardar(); ir('sesion'); };
   requestAnimationFrame(() => animarAnillo(pct(r.b, r.n)));
