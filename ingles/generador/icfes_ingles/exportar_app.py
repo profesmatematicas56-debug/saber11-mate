@@ -13,6 +13,7 @@ from pathlib import Path
 from .auditoria import auditar
 from .formato import PARTES, PESOS, SIMULACRO_55, leer_todo
 from . import ruta as RUTA
+from . import produccion as PROD
 
 
 def main():
@@ -44,6 +45,13 @@ def main():
     e2, _ = RUTA.auditar(niveles)
     if e2:
         sys.exit('No se exporta: la auditoría de la ruta encontró errores.')
+    prod = PROD.leer()
+    if PROD.auditar(prod):
+        sys.exit('No se exporta: la auditoría de speaking y writing encontró errores.')
+    for d in prod.values():
+        for t in d['P'] + d['W']:
+            t.pop('linea', None)
+    (sal / 'produccion.json').write_text(json.dumps(prod, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
     (sal / 'ruta.json').write_text(json.dumps(dict(version=salida['version'], niveles=niveles), ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
 
 

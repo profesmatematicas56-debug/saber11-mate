@@ -138,3 +138,10 @@ table{border-collapse:collapse;font-size:.88rem;min-width:100%} th,td{border:1px
 .pz.mal{border-color:var(--mal);background:var(--mal-f)}
 textarea{resize:vertical;min-height:70px;font-size:1.05rem}
 .btn.verde{background:var(--ok)} .btn.rojo{background:var(--mal)}
+/* hablar y escribir */
+.burbuja .si{color:var(--ok)} .burbuja .no{color:var(--mal);text-decoration:underline wavy}
+.btn.mic{background:var(--ok);font-size:1.1rem}
+.btn.mic.activo{background:var(--mal);animation:latido 1.2s ease-in-out infinite}
+ul.errores{padding-left:18px;margin:6px 0} ul.errores li{margin:4px 0}
+#vivo{min-height:1.2em;font-style:italic;margin-top:6px}
+details summary{cursor:pointer;font-weight:600}

@@ -9,7 +9,7 @@ const LET = 'ABCDEFGH';
 const CLAVE_LS = 'saber11_ingles_v1';
 const NIVELES = ['A1', 'A2', 'B1'];
 
-let BANCO = null, RUTA = null, PORID = {}, BLOQUE = {};
+let BANCO = null, RUTA = null, PROD = null, PORID = {}, BLOQUE = {};
 const $ = (s, r = document) => r.querySelector(s);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const pct = (b, t) => t ? Math.round(100 * b / t) : 0;
@@ -162,6 +162,7 @@ function pintar() {
   if (!E.perfil) v = 'perfil';
   if ((v === 'sesion' || v === 'resultado') && !E.sesion) v = 'inicio';
   if (v === 'leccion' && !E.leccion) v = 'ruta';
+  if (v === 'practica-oral' && !E.prodSes) v = 'habla';
   if (window.antesDePintar) antesDePintar(v);
   if (!VISTAS[v]) v = 'inicio';
   $('#atras').hidden = v === 'inicio' || (v === 'perfil' && !E.perfil);
@@ -169,7 +170,7 @@ function pintar() {
   VISTAS[v]();
   if (v !== 'sesion') scrollTo(0, 0);
 }
-$('#atras').onclick = () => ir(location.hash === '#leccion' ? 'ruta' : 'inicio');
+$('#atras').onclick = () => ir(location.hash === '#leccion' ? 'ruta' : ['#practica-oral', '#chatbot'].includes(location.hash) ? 'habla' : 'inicio');
 function titulo(t) { $('#titulo').textContent = t; document.title = t === 'Saber 11 · Inglés' ? t : `${t} · Saber 11 Inglés`; }
 function vista(html) { $('#vista').innerHTML = html; }
 function pie(html) { const d = document.createElement('div'); d.id = 'pie'; d.className = 'pie'; d.innerHTML = `<div class="dentro">${html}</div>`; document.body.appendChild(d); return d; }
@@ -223,6 +224,7 @@ VISTAS.inicio = () => {
   ${pend ? `<button class="opcion-menu grande" id="seguir"><span class="em">▶</span><div><b>Continuar: ${esc(S.titulo)}</b><br><span>Vas en la ${S.resp.filter(x => x !== null).length} de ${S.ids.length}</span></div></button>` : ''}
   <div class="menu" style="margin-top:10px">
     ${RUTA ? `<button class="opcion-menu grande ruta-btn" data-ir="ruta"><span class="em">🗺️</span><div><b>Ruta de inglés A1 → C1</b><br><span>${resumenRuta()}</span></div></button>` : ''}
+    ${PROD ? `<button class="opcion-menu grande" data-ir="habla"><span class="em">🎤</span><div><b>Hablar y escribir</b><br><span>Speaking y writing con corrección, exámenes orales y escritos</span></div></button>` : ''}
     <button class="opcion-menu grande" id="rapida"><span class="em">⚡</span><div><b>Práctica rápida</b><br><span>11 preguntas cortas (partes 1 a 3), con explicación al responder</span></div></button>
     <button class="opcion-menu" data-ir="simulacro"><span class="em">📝</span><b>Simulacro</b><span>Las 7 partes, unas 55 preguntas</span></button>
     <button class="opcion-menu" data-ir="partes"><span class="em">🎯</span><b>Por parte</b><span>Vocabulario, avisos, lectura…</span></button>
@@ -443,6 +445,7 @@ async function iniciar() {
   try {
     BANCO = await fetch('banco/banco.json').then(r => r.json());
     RUTA = await fetch('banco/ruta.json').then(r => r.json()).catch(() => null);
+    PROD = await fetch('banco/produccion.json').then(r => r.json()).catch(() => null);
   }
   catch (e) {
     vista('<div class="tarjeta"><b>No se pudieron cargar las preguntas.</b><p>Ábrela una vez con internet para guardarlas en el celular.</p></div>');

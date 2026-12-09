@@ -57,7 +57,13 @@ Esta app vive en la carpeta `ingles/` del repositorio de la app de matemáticas 
 - El dictado acepta contracciones (I'm = I am) y avisa si hay un error pequeño de ortografía.
 - `python -m icfes_ingles.ruta` audita la ruta (mínimos por lección, traducciones o vocabulario repetidos que vuelvan ambiguo un ejercicio, oraciones muy largas, ortografía).
 
-## Próximas etapas
+## Hablar y escribir (etapa 3)
 
-3. Speaking con el reconocimiento de voz del navegador y writing con reglas y LanguageTool; ejercicios para practicar en el chatbot propio del estudiante.
-4. Exámenes orales y escritos con reporte al docente.
+- Tareas por subnivel en `generador/icfes_ingles/produccion/tareas.txt`: 4 preguntas orales y 2 escritos por subnivel (40 y 20 en total). La auditoría (`python -m icfes_ingles.produccion`) exige que la respuesta modelo de cada tarea pase las mismas reglas con que se califica al estudiante.
+- **Repetir frases:** la app dice la frase (voz del celular), el estudiante la repite y el reconocimiento de voz del navegador la pasa a texto. Se marca qué palabras se entendieron. No califica la pronunciación fonema por fonema.
+- **Responder preguntas:** se revisa la extensión, que use la estructura del nivel (por ejemplo, pasado simple) y que no meta español.
+- **Escribir:** rúbrica automática de 100 puntos: extensión 25, estructuras del nivel 25, forma 15 y gramática y ortografía 35 (LanguageTool, gratis; si no hay internet, se califica sin esa parte).
+- **Practicar con IA:** la app arma un ejercicio para pegar en el chatbot propio del estudiante. La app no se conecta a ninguna IA.
+- **Exámenes oral y escrito:** se envían a la hoja del docente (si el estudiante lo autorizó) con lo que la app entendió o el texto escrito en la columna "detalle".
+- Privacidad: el reconocimiento de voz de Chrome usa los servidores de Google y LanguageTool recibe el texto escrito. La app no graba audio.
+- Requisitos: Chrome en Android para hablar. En iPhone, el reconocimiento depende de la versión de Safari.

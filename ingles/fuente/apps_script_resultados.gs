@@ -7,10 +7,11 @@
  *     Ejecutar como: Yo.  Quién tiene acceso: Cualquier persona.
  *  4. Autoriza con tu cuenta y copia la URL que termina en /exec.
  *  5. Pega esa URL en config.js (hojaURL) y vuelve a publicar la app.
+ * La columna "detalle" trae el texto de los exámenes escritos y lo que la app reconoció en los orales.
  * Solo llegan resultados de estudiantes que marcaron la casilla de envío en "Mis datos".
  */
 const COLUMNAS = ['fecha', 'nombre', 'curso', 'tipo', 'preguntas', 'correctas', 'porcentaje', 'sin_responder', 'minutos',
-  'parte1', 'parte2', 'parte3', 'parte4', 'parte5', 'parte6', 'parte7', 'nivel_estimado', 'dispositivo', 'version_banco'];
+  'parte1', 'parte2', 'parte3', 'parte4', 'parte5', 'parte6', 'parte7', 'nivel_estimado', 'dispositivo', 'version_banco', 'detalle'];
 
 function doPost(e) {
   const lock = LockService.getScriptLock();
@@ -24,7 +25,7 @@ function doPost(e) {
     const fila = COLUMNAS.map(c => {
       let v = d[c] === undefined ? '' : d[c];
       if (c === 'fecha') return new Date(v);
-      if (typeof v === 'string') { v = v.slice(0, 300); if (/^[=+\-@]/.test(v)) v = "'" + v; }
+      if (typeof v === 'string') { v = v.slice(0, c === 'detalle' ? 3000 : 300); if (/^[=+\-@]/.test(v)) v = "'" + v; }
       return v;
     });
     hoja.appendRow(fila);
